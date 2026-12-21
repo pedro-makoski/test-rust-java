@@ -11,6 +11,8 @@ Suíte automatizada de benchmark, monitoramento de recursos e análise de volume
 - **Carga Concorrente:** As 34 rotas de CRUD/consulta foram executadas com **200 requisições** e **concorrência 20**; as rotas com hash Bcrypt (`POST /user/create-account`, `POST /user/login`, `POST /professor/create`) e `DELETE /professor/{id}` foram executadas com **40 requisições** e **concorrência 10** em ambas as linguagens.
 - **Monitoramento de RAM:** Durante cada rota e ao longo de toda a suíte, o uso de memória do container da aplicação foi amostrado continuamente via `docker stats`.
 
+**Observação:** _Por fins de comparação justa, o repositório original do rust-alunos foi alterado para que faça requisições multi-thread_
+
 ## 2. Ambiente de Testes
 
 | Propriedade                       | Valor                                                                      |
