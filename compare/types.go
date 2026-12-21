@@ -2,13 +2,11 @@ package compare
 
 import "time"
 
-// RAMSample represents a timestamped memory usage measurement (in MB) for an app container.
 type RAMSample struct {
 	ElapsedMs int64   `json:"elapsedMs"`
 	MemoryMB  float64 `json:"memoryMB"`
 }
 
-// RouteMetrics stores performance and memory metrics collected for a single API route.
 type RouteMetrics struct {
 	Name          string      `json:"name"`
 	Slug          string      `json:"slug"`
@@ -32,7 +30,6 @@ type RouteMetrics struct {
 	RAMSamples    []RAMSample `json:"ramSamples"`
 }
 
-// LanguageResult aggregates all route metrics and overall averages for one backend implementation.
 type LanguageResult struct {
 	Language                string         `json:"language"`
 	ContainerName           string         `json:"containerName"`
@@ -50,7 +47,6 @@ type LanguageResult struct {
 	TimelineRAMSamples      []RAMSample    `json:"timelineRamSamples"`
 }
 
-// LOCStats holds codebase size statistics for a target directory and file extension.
 type LOCStats struct {
 	Language     string `json:"language"`
 	RootDir      string `json:"rootDir"`
@@ -62,7 +58,6 @@ type LOCStats struct {
 	CommentLines int    `json:"commentLines"`
 }
 
-// HostInfo records test environment hardware and software specifications.
 type HostInfo struct {
 	OS            string `json:"os"`
 	Arch          string `json:"arch"`
@@ -71,7 +66,6 @@ type HostInfo struct {
 	DockerVersion string `json:"dockerVersion"`
 }
 
-// BenchmarkReport is the top-level persisted benchmark artifact consumed by the report generator.
 type BenchmarkReport struct {
 	GeneratedAt       time.Time      `json:"generatedAt"`
 	Concurrency       int            `json:"concurrency"`

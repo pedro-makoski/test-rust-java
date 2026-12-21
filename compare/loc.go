@@ -8,8 +8,6 @@ import (
 	"strings"
 )
 
-// AnalyzeLOC counts files, total lines, blank lines, comment lines, and code lines
-// for all files matching ext under rootDir.
 func AnalyzeLOC(language, rootDir, ext string) (LOCStats, error) {
 	stats := LOCStats{
 		Language:  language,
@@ -48,7 +46,7 @@ func countFileLines(path string) (total, code, blank, comment int, err error) {
 
 	inBlockComment := false
 	scanner := bufio.NewScanner(f)
-	// Allow long lines up to 1MB.
+
 	scanner.Buffer(make([]byte, 0, 64*1024), 1024*1024)
 
 	for scanner.Scan() {

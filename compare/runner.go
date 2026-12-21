@@ -16,7 +16,6 @@ import (
 	"github.com/pedro-makoski/test-rust-java/routes"
 )
 
-// RunConfig defines identical load parameters applied to both Java and Rust backends.
 type RunConfig struct {
 	BaseURL           string
 	ContainerName     string
@@ -56,7 +55,6 @@ type routeCase struct {
 	Exec        func(ctx context.Context, idx int) routes.RouteResult
 }
 
-// RunLanguageSuite executes the full 38-route benchmark suite against a running backend.
 func RunLanguageSuite(ctx context.Context, cfg RunConfig) (LanguageResult, error) {
 	startedAt := time.Now()
 	client := &http.Client{
@@ -74,7 +72,6 @@ func RunLanguageSuite(ctx context.Context, cfg RunConfig) (LanguageResult, error
 		return LanguageResult{}, fmt.Errorf("seed %s: %w", cfg.Language, err)
 	}
 
-	// Start a continuous suite-wide RAM monitor to capture overall RAM timeline.
 	suiteMonitor := StartRAMMonitor(cfg.ContainerName, cfg.RAMSampleInterval)
 
 	cases := buildRouteCases(cfg, seed)
@@ -230,7 +227,6 @@ func seedEntities(ctx context.Context, cfg RunConfig, client *http.Client) (*see
 		return nil, err
 	}
 
-	// Link primary entities so grid/overview/details endpoints return populated data.
 	if r := routes.AddTurmaInPeriodo(ctx, auth, periodo1, turma1); !r.Success() {
 		return nil, fmt.Errorf("link turma1-periodo1: status=%d body=%s", r.StatusCode, string(r.Body))
 	}
@@ -269,7 +265,6 @@ func seedEntities(ctx context.Context, cfg RunConfig, client *http.Client) (*see
 		DeleteProfIDs:    make([]string, cfg.BcryptRequests),
 	}
 
-	// Pre-seed unique entities for PATCH link routes and DELETE routes.
 	for i := 0; i < cfg.RequestsPerRoute; i++ {
 		id, err := createTurma(fmt.Sprintf("Turma Link %d", i))
 		if err != nil {
@@ -326,7 +321,7 @@ func buildRouteCases(cfg RunConfig, s *seedData) []routeCase {
 	bc := cfg.BcryptConcurrency
 
 	return []routeCase{
-		// User (4 routes)
+
 		{
 			Name: "POST /user/create-account", Method: "POST", Path: "/user/create-account",
 			Requests: bn, Concurrency: bc,
@@ -365,7 +360,6 @@ func buildRouteCases(cfg RunConfig, s *seedData) []routeCase {
 			},
 		},
 
-		// Turma (4 routes)
 		{
 			Name: "POST /turma/create", Method: "POST", Path: "/turma/create",
 			Requests: n, Concurrency: c,
@@ -403,7 +397,6 @@ func buildRouteCases(cfg RunConfig, s *seedData) []routeCase {
 			},
 		},
 
-		// Professor (5 routes)
 		{
 			Name: "POST /professor/create", Method: "POST", Path: "/professor/create",
 			Requests: bn, Concurrency: bc,
@@ -450,7 +443,6 @@ func buildRouteCases(cfg RunConfig, s *seedData) []routeCase {
 			},
 		},
 
-		// Periodo (6 routes)
 		{
 			Name: "POST /periodo/create", Method: "POST", Path: "/periodo/create",
 			Requests: n, Concurrency: c,
@@ -502,7 +494,6 @@ func buildRouteCases(cfg RunConfig, s *seedData) []routeCase {
 			},
 		},
 
-		// Materia (10 routes)
 		{
 			Name: "POST /materia/create", Method: "POST", Path: "/materia/create",
 			Requests: n, Concurrency: c,
@@ -582,7 +573,6 @@ func buildRouteCases(cfg RunConfig, s *seedData) []routeCase {
 			},
 		},
 
-		// Aluno (9 routes)
 		{
 			Name: "POST /aluno/create", Method: "POST", Path: "/aluno/create",
 			Requests: n, Concurrency: c,
@@ -760,7 +750,6 @@ func aggregateLanguageResult(cfg RunConfig, startedAt, finishedAt time.Time, rou
 	count := float64(len(routes))
 	avgRAM, peakRAM := summarizeRAM(timelineRAM)
 
-	// Ensure peak RAM reflects the maximum observed across both route monitors and suite monitor.
 	for _, r := range routes {
 		if r.PeakRAMMB > peakRAM {
 			peakRAM = r.PeakRAMMB
