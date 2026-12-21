@@ -1,0 +1,3346 @@
+{
+  "generatedAt": "2026-12-21T12:38:29.266361827-03:00",
+  "concurrency": 20,
+  "requestsPerRoute": 200,
+  "bcryptConcurrency": 10,
+  "bcryptRequests": 40,
+  "hostInfo": {
+    "os": "linux",
+    "arch": "amd64",
+    "numCpu": 8,
+    "goVersion": "go1.26.8",
+    "dockerVersion": "Docker version 29.6.1, build 8900f1d"
+  },
+  "java": {
+    "language": "java",
+    "containerName": "bench-java-app",
+    "startedAt": "2026-12-21T12:30:10.244630412-03:00",
+    "finishedAt": "2026-12-21T12:34:06.834050898-03:00",
+    "routes": [
+      {
+        "name": "POST /user/create-account",
+        "slug": "post_user_create_account",
+        "method": "POST",
+        "path": "/user/create-account",
+        "totalRequests": 40,
+        "concurrency": 10,
+        "successCount": 40,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 565.574,
+        "throughputRps": 70.72456321331933,
+        "minLatencyMs": 94.727,
+        "maxLatencyMs": 246.707,
+        "avgLatencyMs": 131.05667499999998,
+        "p50LatencyMs": 111.922,
+        "p95LatencyMs": 214.03584999999998,
+        "p99LatencyMs": 235.74994999999996,
+        "avgRamMB": 438.65,
+        "peakRamMB": 438.9,
+        "ramSamples": [
+          {
+            "elapsedMs": 2016,
+            "memoryMB": 438
+          },
+          {
+            "elapsedMs": 4016,
+            "memoryMB": 438.9
+          },
+          {
+            "elapsedMs": 6021,
+            "memoryMB": 438.9
+          },
+          {
+            "elapsedMs": 8029,
+            "memoryMB": 438.8
+          }
+        ]
+      },
+      {
+        "name": "POST /user/login",
+        "slug": "post_user_login",
+        "method": "POST",
+        "path": "/user/login",
+        "totalRequests": 40,
+        "concurrency": 10,
+        "successCount": 40,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 642.017,
+        "throughputRps": 62.30362685346067,
+        "minLatencyMs": 89.996,
+        "maxLatencyMs": 372.415,
+        "avgLatencyMs": 152.11944999999997,
+        "p50LatencyMs": 116.4995,
+        "p95LatencyMs": 304.62939999999986,
+        "p99LatencyMs": 359.58633999999995,
+        "avgRamMB": 439.52,
+        "peakRamMB": 439.7,
+        "ramSamples": [
+          {
+            "elapsedMs": 2022,
+            "memoryMB": 438.8
+          },
+          {
+            "elapsedMs": 4026,
+            "memoryMB": 439.7
+          },
+          {
+            "elapsedMs": 6026,
+            "memoryMB": 439.7
+          },
+          {
+            "elapsedMs": 8033,
+            "memoryMB": 439.7
+          },
+          {
+            "elapsedMs": 10039,
+            "memoryMB": 439.7
+          }
+        ]
+      },
+      {
+        "name": "GET /user/me",
+        "slug": "get_user_me",
+        "method": "GET",
+        "path": "/user/me",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 144.382,
+        "throughputRps": 1385.2086876105554,
+        "minLatencyMs": 4.677,
+        "maxLatencyMs": 42.228,
+        "avgLatencyMs": 13.997804999999993,
+        "p50LatencyMs": 12.385,
+        "p95LatencyMs": 25.955849999999995,
+        "p99LatencyMs": 40.97182999999999,
+        "avgRamMB": 443.4,
+        "peakRamMB": 447.1,
+        "ramSamples": [
+          {
+            "elapsedMs": 2014,
+            "memoryMB": 439.7
+          },
+          {
+            "elapsedMs": 4022,
+            "memoryMB": 447.1
+          }
+        ]
+      },
+      {
+        "name": "DELETE /user/deslogin",
+        "slug": "delete_user_deslogin",
+        "method": "DELETE",
+        "path": "/user/deslogin",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 122.507,
+        "throughputRps": 1632.5560540774072,
+        "minLatencyMs": 3.119,
+        "maxLatencyMs": 28.874,
+        "avgLatencyMs": 11.653889999999997,
+        "p50LatencyMs": 10.883,
+        "p95LatencyMs": 19.60445,
+        "p99LatencyMs": 26.98128999999999,
+        "avgRamMB": 447.5,
+        "peakRamMB": 447.9,
+        "ramSamples": [
+          {
+            "elapsedMs": 1999,
+            "memoryMB": 447.1
+          },
+          {
+            "elapsedMs": 4002,
+            "memoryMB": 447.9
+          }
+        ]
+      },
+      {
+        "name": "POST /turma/create",
+        "slug": "post_turma_create",
+        "method": "POST",
+        "path": "/turma/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 263.2,
+        "throughputRps": 759.8769585952087,
+        "minLatencyMs": 10.03,
+        "maxLatencyMs": 69.894,
+        "avgLatencyMs": 25.446930000000012,
+        "p50LatencyMs": 24.328,
+        "p95LatencyMs": 43.588999999999984,
+        "p99LatencyMs": 49.73975999999994,
+        "avgRamMB": 451.5,
+        "peakRamMB": 453.3,
+        "ramSamples": [
+          {
+            "elapsedMs": 2015,
+            "memoryMB": 447.9
+          },
+          {
+            "elapsedMs": 4036,
+            "memoryMB": 453.3
+          },
+          {
+            "elapsedMs": 6048,
+            "memoryMB": 453.3
+          }
+        ]
+      },
+      {
+        "name": "GET /turma",
+        "slug": "get_turma",
+        "method": "GET",
+        "path": "/turma",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 371.94,
+        "throughputRps": 537.719699330266,
+        "minLatencyMs": 9.858,
+        "maxLatencyMs": 141.708,
+        "avgLatencyMs": 36.276475000000005,
+        "p50LatencyMs": 27.262,
+        "p95LatencyMs": 115.8083999999999,
+        "p99LatencyMs": 135.55084999999994,
+        "avgRamMB": 461.37999999999994,
+        "peakRamMB": 463.9,
+        "ramSamples": [
+          {
+            "elapsedMs": 2000,
+            "memoryMB": 453.2
+          },
+          {
+            "elapsedMs": 4004,
+            "memoryMB": 463.9
+          },
+          {
+            "elapsedMs": 6014,
+            "memoryMB": 463.3
+          },
+          {
+            "elapsedMs": 8038,
+            "memoryMB": 463.3
+          },
+          {
+            "elapsedMs": 10045,
+            "memoryMB": 463.2
+          }
+        ]
+      },
+      {
+        "name": "GET /turma/{id}",
+        "slug": "get_turma_id",
+        "method": "GET",
+        "path": "/turma/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 166.243,
+        "throughputRps": 1203.0554166845295,
+        "minLatencyMs": 5.975,
+        "maxLatencyMs": 31.969,
+        "avgLatencyMs": 15.878530000000005,
+        "p50LatencyMs": 15.2665,
+        "p95LatencyMs": 25.057299999999987,
+        "p99LatencyMs": 29.874329999999993,
+        "avgRamMB": 468.5,
+        "peakRamMB": 473.8,
+        "ramSamples": [
+          {
+            "elapsedMs": 2008,
+            "memoryMB": 463.2
+          },
+          {
+            "elapsedMs": 4016,
+            "memoryMB": 473.8
+          }
+        ]
+      },
+      {
+        "name": "PUT /turma/{id}",
+        "slug": "put_turma_id",
+        "method": "PUT",
+        "path": "/turma/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 541.594,
+        "throughputRps": 369.279697995382,
+        "minLatencyMs": 16.088,
+        "maxLatencyMs": 137.999,
+        "avgLatencyMs": 52.785374999999995,
+        "p50LatencyMs": 48.441500000000005,
+        "p95LatencyMs": 93.41024999999998,
+        "p99LatencyMs": 117.23645999999995,
+        "avgRamMB": 469.8666666666666,
+        "peakRamMB": 470.7,
+        "ramSamples": [
+          {
+            "elapsedMs": 1996,
+            "memoryMB": 468.2
+          },
+          {
+            "elapsedMs": 4016,
+            "memoryMB": 470.7
+          },
+          {
+            "elapsedMs": 6012,
+            "memoryMB": 470.7
+          }
+        ]
+      },
+      {
+        "name": "POST /professor/create",
+        "slug": "post_professor_create",
+        "method": "POST",
+        "path": "/professor/create",
+        "totalRequests": 40,
+        "concurrency": 10,
+        "successCount": 40,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 591.263,
+        "throughputRps": 67.65173260814375,
+        "minLatencyMs": 89.475,
+        "maxLatencyMs": 231.969,
+        "avgLatencyMs": 138.3477,
+        "p50LatencyMs": 126.93350000000001,
+        "p95LatencyMs": 212.43674999999996,
+        "p99LatencyMs": 229.56620999999998,
+        "avgRamMB": 473.3666666666666,
+        "peakRamMB": 474.6,
+        "ramSamples": [
+          {
+            "elapsedMs": 2003,
+            "memoryMB": 470.9
+          },
+          {
+            "elapsedMs": 4017,
+            "memoryMB": 474.6
+          },
+          {
+            "elapsedMs": 6016,
+            "memoryMB": 474.6
+          }
+        ]
+      },
+      {
+        "name": "GET /professor",
+        "slug": "get_professor",
+        "method": "GET",
+        "path": "/professor",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 496.05,
+        "throughputRps": 403.1844621610596,
+        "minLatencyMs": 20.603,
+        "maxLatencyMs": 110.991,
+        "avgLatencyMs": 47.966315000000016,
+        "p50LatencyMs": 44.775999999999996,
+        "p95LatencyMs": 80.70774999999999,
+        "p99LatencyMs": 93.84033999999997,
+        "avgRamMB": 476.125,
+        "peakRamMB": 476.8,
+        "ramSamples": [
+          {
+            "elapsedMs": 2026,
+            "memoryMB": 474.5
+          },
+          {
+            "elapsedMs": 4022,
+            "memoryMB": 476.6
+          },
+          {
+            "elapsedMs": 6034,
+            "memoryMB": 476.6
+          },
+          {
+            "elapsedMs": 8046,
+            "memoryMB": 476.8
+          }
+        ]
+      },
+      {
+        "name": "GET /professor/{id}",
+        "slug": "get_professor_id",
+        "method": "GET",
+        "path": "/professor/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 147.815,
+        "throughputRps": 1353.033958784556,
+        "minLatencyMs": 5.006,
+        "maxLatencyMs": 32.891,
+        "avgLatencyMs": 14.409489999999998,
+        "p50LatencyMs": 13.561499999999999,
+        "p95LatencyMs": 24.203,
+        "p99LatencyMs": 26.41560999999999,
+        "avgRamMB": 476.6,
+        "peakRamMB": 476.7,
+        "ramSamples": [
+          {
+            "elapsedMs": 2005,
+            "memoryMB": 476.5
+          },
+          {
+            "elapsedMs": 4028,
+            "memoryMB": 476.7
+          }
+        ]
+      },
+      {
+        "name": "PUT /professor/{id}",
+        "slug": "put_professor_id",
+        "method": "PUT",
+        "path": "/professor/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 433.364,
+        "throughputRps": 461.5050439582285,
+        "minLatencyMs": 11.368,
+        "maxLatencyMs": 135.621,
+        "avgLatencyMs": 41.93661000000001,
+        "p50LatencyMs": 38.069500000000005,
+        "p95LatencyMs": 67.88365,
+        "p99LatencyMs": 85.98272999999983,
+        "avgRamMB": 483.3,
+        "peakRamMB": 485,
+        "ramSamples": [
+          {
+            "elapsedMs": 2007,
+            "memoryMB": 476.7
+          },
+          {
+            "elapsedMs": 4012,
+            "memoryMB": 485
+          },
+          {
+            "elapsedMs": 6018,
+            "memoryMB": 485
+          },
+          {
+            "elapsedMs": 8027,
+            "memoryMB": 484.9
+          },
+          {
+            "elapsedMs": 10053,
+            "memoryMB": 484.9
+          }
+        ]
+      },
+      {
+        "name": "DELETE /professor/{id}",
+        "slug": "delete_professor_id",
+        "method": "DELETE",
+        "path": "/professor/{id}",
+        "totalRequests": 40,
+        "concurrency": 10,
+        "successCount": 40,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 111.595,
+        "throughputRps": 358.43761060040526,
+        "minLatencyMs": 11.646,
+        "maxLatencyMs": 55.366,
+        "avgLatencyMs": 27.50445,
+        "p50LatencyMs": 21.356,
+        "p95LatencyMs": 50.90955,
+        "p99LatencyMs": 53.632059999999996,
+        "avgRamMB": 486,
+        "peakRamMB": 487.1,
+        "ramSamples": [
+          {
+            "elapsedMs": 2006,
+            "memoryMB": 484.9
+          },
+          {
+            "elapsedMs": 4011,
+            "memoryMB": 487.1
+          }
+        ]
+      },
+      {
+        "name": "POST /periodo/create",
+        "slug": "post_periodo_create",
+        "method": "POST",
+        "path": "/periodo/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 214.287,
+        "throughputRps": 933.3247411457663,
+        "minLatencyMs": 8.812,
+        "maxLatencyMs": 43.243,
+        "avgLatencyMs": 20.400139999999993,
+        "p50LatencyMs": 20.076999999999998,
+        "p95LatencyMs": 30.468699999999988,
+        "p99LatencyMs": 39.28939,
+        "avgRamMB": 490,
+        "peakRamMB": 492.9,
+        "ramSamples": [
+          {
+            "elapsedMs": 2005,
+            "memoryMB": 487.1
+          },
+          {
+            "elapsedMs": 4014,
+            "memoryMB": 492.9
+          }
+        ]
+      },
+      {
+        "name": "GET /periodo",
+        "slug": "get_periodo",
+        "method": "GET",
+        "path": "/periodo",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 230.834,
+        "throughputRps": 866.4234041443709,
+        "minLatencyMs": 8.143,
+        "maxLatencyMs": 46.666,
+        "avgLatencyMs": 22.075010000000006,
+        "p50LatencyMs": 20.700499999999998,
+        "p95LatencyMs": 42.7447,
+        "p99LatencyMs": 43.22118999999999,
+        "avgRamMB": 486.8,
+        "peakRamMB": 487.1,
+        "ramSamples": [
+          {
+            "elapsedMs": 2016,
+            "memoryMB": 486.5
+          },
+          {
+            "elapsedMs": 4018,
+            "memoryMB": 487.1
+          }
+        ]
+      },
+      {
+        "name": "GET /periodo/{id}",
+        "slug": "get_periodo_id",
+        "method": "GET",
+        "path": "/periodo/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 102.227,
+        "throughputRps": 1956.411465572871,
+        "minLatencyMs": 4.085,
+        "maxLatencyMs": 24.92,
+        "avgLatencyMs": 9.799945000000006,
+        "p50LatencyMs": 8.849499999999999,
+        "p95LatencyMs": 16.605499999999996,
+        "p99LatencyMs": 24.784959999999998,
+        "avgRamMB": 492.45000000000005,
+        "peakRamMB": 497.8,
+        "ramSamples": [
+          {
+            "elapsedMs": 2015,
+            "memoryMB": 487.1
+          },
+          {
+            "elapsedMs": 4012,
+            "memoryMB": 497.8
+          }
+        ]
+      },
+      {
+        "name": "PUT /periodo/{id}",
+        "slug": "put_periodo_id",
+        "method": "PUT",
+        "path": "/periodo/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 192.762,
+        "throughputRps": 1037.547026754141,
+        "minLatencyMs": 3.826,
+        "maxLatencyMs": 92.258,
+        "avgLatencyMs": 18.881835,
+        "p50LatencyMs": 13.3875,
+        "p95LatencyMs": 49.4054,
+        "p99LatencyMs": 78.57291999999997,
+        "avgRamMB": 498,
+        "peakRamMB": 498.2,
+        "ramSamples": [
+          {
+            "elapsedMs": 2013,
+            "memoryMB": 497.8
+          },
+          {
+            "elapsedMs": 4038,
+            "memoryMB": 498.2
+          }
+        ]
+      },
+      {
+        "name": "PATCH /periodo/add-turma-in-periodo/{periodoId}",
+        "slug": "patch_periodo_add_turma_in_periodo_periodoid",
+        "method": "PATCH",
+        "path": "/periodo/add-turma-in-periodo/{periodoId}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 265.109,
+        "throughputRps": 754.4039831896613,
+        "minLatencyMs": 6.992,
+        "maxLatencyMs": 54.685,
+        "avgLatencyMs": 25.833095,
+        "p50LatencyMs": 23.784,
+        "p95LatencyMs": 41.915999999999976,
+        "p99LatencyMs": 52.43237,
+        "avgRamMB": 498.5333333333333,
+        "peakRamMB": 499,
+        "ramSamples": [
+          {
+            "elapsedMs": 2004,
+            "memoryMB": 498.2
+          },
+          {
+            "elapsedMs": 4011,
+            "memoryMB": 499
+          },
+          {
+            "elapsedMs": 6017,
+            "memoryMB": 498.4
+          }
+        ]
+      },
+      {
+        "name": "DELETE /periodo/{id}",
+        "slug": "delete_periodo_id",
+        "method": "DELETE",
+        "path": "/periodo/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 253.469,
+        "throughputRps": 789.0490439706219,
+        "minLatencyMs": 11.155,
+        "maxLatencyMs": 64.302,
+        "avgLatencyMs": 24.611165,
+        "p50LatencyMs": 21.586,
+        "p95LatencyMs": 50.27774999999997,
+        "p99LatencyMs": 60.68660999999998,
+        "avgRamMB": 498.5,
+        "peakRamMB": 498.6,
+        "ramSamples": [
+          {
+            "elapsedMs": 2008,
+            "memoryMB": 498.3
+          },
+          {
+            "elapsedMs": 4027,
+            "memoryMB": 498.6
+          },
+          {
+            "elapsedMs": 6035,
+            "memoryMB": 498.6
+          }
+        ]
+      },
+      {
+        "name": "POST /materia/create",
+        "slug": "post_materia_create",
+        "method": "POST",
+        "path": "/materia/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 215.699,
+        "throughputRps": 927.2155668775066,
+        "minLatencyMs": 7.986,
+        "maxLatencyMs": 37.778,
+        "avgLatencyMs": 20.70128999999999,
+        "p50LatencyMs": 20.2625,
+        "p95LatencyMs": 31.226699999999994,
+        "p99LatencyMs": 33.436679999999996,
+        "avgRamMB": 498.85,
+        "peakRamMB": 499,
+        "ramSamples": [
+          {
+            "elapsedMs": 2000,
+            "memoryMB": 498.7
+          },
+          {
+            "elapsedMs": 4006,
+            "memoryMB": 499
+          }
+        ]
+      },
+      {
+        "name": "GET /materia",
+        "slug": "get_materia",
+        "method": "GET",
+        "path": "/materia",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 281.984,
+        "throughputRps": 709.257833631312,
+        "minLatencyMs": 7.864,
+        "maxLatencyMs": 67.635,
+        "avgLatencyMs": 26.585610000000003,
+        "p50LatencyMs": 24.386000000000003,
+        "p95LatencyMs": 47.08839999999999,
+        "p99LatencyMs": 53.36318999999998,
+        "avgRamMB": 499.26666666666665,
+        "peakRamMB": 499.4,
+        "ramSamples": [
+          {
+            "elapsedMs": 2003,
+            "memoryMB": 499
+          },
+          {
+            "elapsedMs": 4025,
+            "memoryMB": 499.4
+          },
+          {
+            "elapsedMs": 6033,
+            "memoryMB": 499.4
+          }
+        ]
+      },
+      {
+        "name": "GET /materia/{id}",
+        "slug": "get_materia_id",
+        "method": "GET",
+        "path": "/materia/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 145.799,
+        "throughputRps": 1371.7430250965256,
+        "minLatencyMs": 4.682,
+        "maxLatencyMs": 41.622,
+        "avgLatencyMs": 13.997549999999999,
+        "p50LatencyMs": 13.256499999999999,
+        "p95LatencyMs": 23.458499999999997,
+        "p99LatencyMs": 28.848559999999956,
+        "avgRamMB": 499.35,
+        "peakRamMB": 499.5,
+        "ramSamples": [
+          {
+            "elapsedMs": 1997,
+            "memoryMB": 499.2
+          },
+          {
+            "elapsedMs": 4010,
+            "memoryMB": 499.5
+          }
+        ]
+      },
+      {
+        "name": "PUT /materia/{id}",
+        "slug": "put_materia_id",
+        "method": "PUT",
+        "path": "/materia/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 468.999,
+        "throughputRps": 426.439443355972,
+        "minLatencyMs": 15.847,
+        "maxLatencyMs": 137.94,
+        "avgLatencyMs": 45.763419999999996,
+        "p50LatencyMs": 41.0255,
+        "p95LatencyMs": 83.22239999999998,
+        "p99LatencyMs": 111.26250999999995,
+        "avgRamMB": 499.76666666666665,
+        "peakRamMB": 499.9,
+        "ramSamples": [
+          {
+            "elapsedMs": 2008,
+            "memoryMB": 499.5
+          },
+          {
+            "elapsedMs": 4024,
+            "memoryMB": 499.9
+          },
+          {
+            "elapsedMs": 6037,
+            "memoryMB": 499.9
+          }
+        ]
+      },
+      {
+        "name": "PATCH /materia/change-turma-materia/{materiaId}",
+        "slug": "patch_materia_change_turma_materia_materiaid",
+        "method": "PATCH",
+        "path": "/materia/change-turma-materia/{materiaId}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 103.959,
+        "throughputRps": 1923.8203871651976,
+        "minLatencyMs": 3.66,
+        "maxLatencyMs": 26.389,
+        "avgLatencyMs": 10.002364999999996,
+        "p50LatencyMs": 9.482,
+        "p95LatencyMs": 18.4256,
+        "p99LatencyMs": 21.00771999999996,
+        "avgRamMB": 500.1,
+        "peakRamMB": 500.2,
+        "ramSamples": [
+          {
+            "elapsedMs": 1998,
+            "memoryMB": 500
+          },
+          {
+            "elapsedMs": 4012,
+            "memoryMB": 500.2
+          }
+        ]
+      },
+      {
+        "name": "PATCH /materia/add-periodo-in-materia/{materiaId}",
+        "slug": "patch_materia_add_periodo_in_materia_materiaid",
+        "method": "PATCH",
+        "path": "/materia/add-periodo-in-materia/{materiaId}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 264.226,
+        "throughputRps": 756.9272057164384,
+        "minLatencyMs": 8.328,
+        "maxLatencyMs": 62.023,
+        "avgLatencyMs": 25.39340500000001,
+        "p50LatencyMs": 25.076500000000003,
+        "p95LatencyMs": 37.38324999999999,
+        "p99LatencyMs": 48.28854999999996,
+        "avgRamMB": 499.9333333333334,
+        "peakRamMB": 500,
+        "ramSamples": [
+          {
+            "elapsedMs": 2000,
+            "memoryMB": 499.9
+          },
+          {
+            "elapsedMs": 4008,
+            "memoryMB": 500
+          },
+          {
+            "elapsedMs": 6015,
+            "memoryMB": 500
+          },
+          {
+            "elapsedMs": 8021,
+            "memoryMB": 499.9
+          },
+          {
+            "elapsedMs": 10029,
+            "memoryMB": 499.9
+          },
+          {
+            "elapsedMs": 12032,
+            "memoryMB": 499.9
+          }
+        ]
+      },
+      {
+        "name": "GET /materia/grid-materias/get",
+        "slug": "get_materia_grid_materias_get",
+        "method": "GET",
+        "path": "/materia/grid-materias/get",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 195.657,
+        "throughputRps": 1022.1928076019907,
+        "minLatencyMs": 5.043,
+        "maxLatencyMs": 65.211,
+        "avgLatencyMs": 18.915605,
+        "p50LatencyMs": 15.131,
+        "p95LatencyMs": 41.656749999999995,
+        "p99LatencyMs": 50.500069999999965,
+        "avgRamMB": 500.1,
+        "peakRamMB": 500.3,
+        "ramSamples": [
+          {
+            "elapsedMs": 2027,
+            "memoryMB": 499.9
+          },
+          {
+            "elapsedMs": 4025,
+            "memoryMB": 500.3
+          }
+        ]
+      },
+      {
+        "name": "GET /materia/grid-materia/get-periodos",
+        "slug": "get_materia_grid_materia_get_periodos",
+        "method": "GET",
+        "path": "/materia/grid-materia/get-periodos",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 258.789,
+        "throughputRps": 772.828613392061,
+        "minLatencyMs": 7.327,
+        "maxLatencyMs": 73.787,
+        "avgLatencyMs": 24.83475500000001,
+        "p50LatencyMs": 21.6465,
+        "p95LatencyMs": 50.645399999999995,
+        "p99LatencyMs": 59.60858999999999,
+        "avgRamMB": 500.7,
+        "peakRamMB": 500.9,
+        "ramSamples": [
+          {
+            "elapsedMs": 2014,
+            "memoryMB": 500.3
+          },
+          {
+            "elapsedMs": 4018,
+            "memoryMB": 500.9
+          },
+          {
+            "elapsedMs": 6028,
+            "memoryMB": 500.9
+          }
+        ]
+      },
+      {
+        "name": "GET /materia/materias-of-aluno/{alunoId}",
+        "slug": "get_materia_materias_of_aluno_alunoid",
+        "method": "GET",
+        "path": "/materia/materias-of-aluno/{alunoId}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 298.561,
+        "throughputRps": 669.8787845630909,
+        "minLatencyMs": 7.68,
+        "maxLatencyMs": 61.995,
+        "avgLatencyMs": 28.271555000000003,
+        "p50LatencyMs": 27.195999999999998,
+        "p95LatencyMs": 47.06094999999999,
+        "p99LatencyMs": 55.210449999999994,
+        "avgRamMB": 501.07500000000005,
+        "peakRamMB": 501.2,
+        "ramSamples": [
+          {
+            "elapsedMs": 2021,
+            "memoryMB": 500.8
+          },
+          {
+            "elapsedMs": 4020,
+            "memoryMB": 501.2
+          },
+          {
+            "elapsedMs": 6026,
+            "memoryMB": 501.2
+          },
+          {
+            "elapsedMs": 8032,
+            "memoryMB": 501.1
+          }
+        ]
+      },
+      {
+        "name": "DELETE /materia/{id}",
+        "slug": "delete_materia_id",
+        "method": "DELETE",
+        "path": "/materia/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 305.906,
+        "throughputRps": 653.7940822907402,
+        "minLatencyMs": 11.262,
+        "maxLatencyMs": 88.716,
+        "avgLatencyMs": 29.96019500000001,
+        "p50LatencyMs": 25.747500000000002,
+        "p95LatencyMs": 64.51615,
+        "p99LatencyMs": 73.1807099999999,
+        "avgRamMB": 501.6333333333334,
+        "peakRamMB": 501.9,
+        "ramSamples": [
+          {
+            "elapsedMs": 2011,
+            "memoryMB": 501.1
+          },
+          {
+            "elapsedMs": 4020,
+            "memoryMB": 501.9
+          },
+          {
+            "elapsedMs": 6025,
+            "memoryMB": 501.9
+          }
+        ]
+      },
+      {
+        "name": "POST /aluno/create",
+        "slug": "post_aluno_create",
+        "method": "POST",
+        "path": "/aluno/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 211.882,
+        "throughputRps": 943.920592113836,
+        "minLatencyMs": 9.613,
+        "maxLatencyMs": 51.446,
+        "avgLatencyMs": 20.40065999999999,
+        "p50LatencyMs": 19.982,
+        "p95LatencyMs": 30.1821,
+        "p99LatencyMs": 38.99400999999991,
+        "avgRamMB": 502.15,
+        "peakRamMB": 502.3,
+        "ramSamples": [
+          {
+            "elapsedMs": 2009,
+            "memoryMB": 502.3
+          },
+          {
+            "elapsedMs": 4018,
+            "memoryMB": 502
+          }
+        ]
+      },
+      {
+        "name": "GET /aluno",
+        "slug": "get_aluno",
+        "method": "GET",
+        "path": "/aluno",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 202.2,
+        "throughputRps": 989.1184262935927,
+        "minLatencyMs": 5.006,
+        "maxLatencyMs": 54.557,
+        "avgLatencyMs": 19.478465,
+        "p50LatencyMs": 16.616500000000002,
+        "p95LatencyMs": 34.90374999999993,
+        "p99LatencyMs": 48.03328999999997,
+        "avgRamMB": 503.2,
+        "peakRamMB": 503.4,
+        "ramSamples": [
+          {
+            "elapsedMs": 2011,
+            "memoryMB": 503
+          },
+          {
+            "elapsedMs": 4028,
+            "memoryMB": 503.4
+          }
+        ]
+      },
+      {
+        "name": "GET /aluno/{id}",
+        "slug": "get_aluno_id",
+        "method": "GET",
+        "path": "/aluno/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 91.808,
+        "throughputRps": 2178.447173445731,
+        "minLatencyMs": 3.347,
+        "maxLatencyMs": 17.549,
+        "avgLatencyMs": 8.728290000000007,
+        "p50LatencyMs": 8.1025,
+        "p95LatencyMs": 16.1409,
+        "p99LatencyMs": 17.178449999999998,
+        "avgRamMB": 503.35,
+        "peakRamMB": 503.4,
+        "ramSamples": [
+          {
+            "elapsedMs": 2007,
+            "memoryMB": 503.3
+          },
+          {
+            "elapsedMs": 4014,
+            "memoryMB": 503.4
+          }
+        ]
+      },
+      {
+        "name": "PUT /aluno/{id}",
+        "slug": "put_aluno_id",
+        "method": "PUT",
+        "path": "/aluno/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 342.717,
+        "throughputRps": 583.5712161702636,
+        "minLatencyMs": 11.611,
+        "maxLatencyMs": 71.265,
+        "avgLatencyMs": 32.93702499999999,
+        "p50LatencyMs": 31.200499999999998,
+        "p95LatencyMs": 55.03229999999998,
+        "p99LatencyMs": 69.75677999999998,
+        "avgRamMB": 503.4666666666667,
+        "peakRamMB": 503.5,
+        "ramSamples": [
+          {
+            "elapsedMs": 2006,
+            "memoryMB": 503.4
+          },
+          {
+            "elapsedMs": 4006,
+            "memoryMB": 503.5
+          },
+          {
+            "elapsedMs": 6024,
+            "memoryMB": 503.5
+          }
+        ]
+      },
+      {
+        "name": "PATCH /aluno/turma/change",
+        "slug": "patch_aluno_turma_change",
+        "method": "PATCH",
+        "path": "/aluno/turma/change",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 167.153,
+        "throughputRps": 1196.5081441343864,
+        "minLatencyMs": 4.96,
+        "maxLatencyMs": 34.899,
+        "avgLatencyMs": 16.264939999999992,
+        "p50LatencyMs": 14.4575,
+        "p95LatencyMs": 28.808849999999993,
+        "p99LatencyMs": 33.38072,
+        "avgRamMB": 503.7,
+        "peakRamMB": 503.7,
+        "ramSamples": [
+          {
+            "elapsedMs": 2007,
+            "memoryMB": 503.7
+          },
+          {
+            "elapsedMs": 4013,
+            "memoryMB": 503.7
+          }
+        ]
+      },
+      {
+        "name": "GET /aluno/overview/{id}",
+        "slug": "get_aluno_overview_id",
+        "method": "GET",
+        "path": "/aluno/overview/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 158.212,
+        "throughputRps": 1264.1255921922748,
+        "minLatencyMs": 5.297,
+        "maxLatencyMs": 36.408,
+        "avgLatencyMs": 15.375825000000003,
+        "p50LatencyMs": 13.18,
+        "p95LatencyMs": 34.63225,
+        "p99LatencyMs": 35.61639999999999,
+        "avgRamMB": 503.9,
+        "peakRamMB": 504.1,
+        "ramSamples": [
+          {
+            "elapsedMs": 1997,
+            "memoryMB": 503.7
+          },
+          {
+            "elapsedMs": 4003,
+            "memoryMB": 504.1
+          }
+        ]
+      },
+      {
+        "name": "POST /aluno/nota-aluno/create",
+        "slug": "post_aluno_nota_aluno_create",
+        "method": "POST",
+        "path": "/aluno/nota-aluno/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 287.584,
+        "throughputRps": 695.447755813911,
+        "minLatencyMs": 11.019,
+        "maxLatencyMs": 59.076,
+        "avgLatencyMs": 28.122195000000005,
+        "p50LatencyMs": 27.426499999999997,
+        "p95LatencyMs": 48.010449999999985,
+        "p99LatencyMs": 55.856599999999986,
+        "avgRamMB": 504.15000000000003,
+        "peakRamMB": 504.3,
+        "ramSamples": [
+          {
+            "elapsedMs": 2025,
+            "memoryMB": 504.1
+          },
+          {
+            "elapsedMs": 4030,
+            "memoryMB": 504.3
+          },
+          {
+            "elapsedMs": 6035,
+            "memoryMB": 504.2
+          },
+          {
+            "elapsedMs": 8038,
+            "memoryMB": 504.1
+          },
+          {
+            "elapsedMs": 10045,
+            "memoryMB": 504.1
+          },
+          {
+            "elapsedMs": 12052,
+            "memoryMB": 504.1
+          }
+        ]
+      },
+      {
+        "name": "GET /aluno/nota-aluno/details",
+        "slug": "get_aluno_nota_aluno_details",
+        "method": "GET",
+        "path": "/aluno/nota-aluno/details",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 133.456,
+        "throughputRps": 1498.6182926668898,
+        "minLatencyMs": 4.941,
+        "maxLatencyMs": 42.44,
+        "avgLatencyMs": 12.976285000000003,
+        "p50LatencyMs": 11.5625,
+        "p95LatencyMs": 21.8626,
+        "p99LatencyMs": 29.181429999999974,
+        "avgRamMB": 504.3,
+        "peakRamMB": 504.5,
+        "ramSamples": [
+          {
+            "elapsedMs": 2006,
+            "memoryMB": 504.1
+          },
+          {
+            "elapsedMs": 4015,
+            "memoryMB": 504.5
+          }
+        ]
+      },
+      {
+        "name": "DELETE /aluno/{id}",
+        "slug": "delete_aluno_id",
+        "method": "DELETE",
+        "path": "/aluno/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 186.354,
+        "throughputRps": 1073.2242557568097,
+        "minLatencyMs": 7.929,
+        "maxLatencyMs": 40.151,
+        "avgLatencyMs": 18.058810000000005,
+        "p50LatencyMs": 17.113,
+        "p95LatencyMs": 29.24764999999999,
+        "p99LatencyMs": 33.55852999999997,
+        "avgRamMB": 505.25,
+        "peakRamMB": 506,
+        "ramSamples": [
+          {
+            "elapsedMs": 2008,
+            "memoryMB": 504.5
+          },
+          {
+            "elapsedMs": 4016,
+            "memoryMB": 506
+          }
+        ]
+      }
+    ],
+    "overallAvgLatencyMs": 32.83550342105263,
+    "overallP50LatencyMs": 29.024197368421053,
+    "overallP95LatencyMs": 59.293531578947345,
+    "overallP99LatencyMs": 70.53627473684207,
+    "overallAvgThroughputRps": 912.0730625139074,
+    "overallAvgRamMB": 485.4964285714287,
+    "overallPeakRamMB": 506,
+    "overallSuccessRate": 100,
+    "timelineRamSamples": [
+      {
+        "elapsedMs": 1453,
+        "memoryMB": 438
+      },
+      {
+        "elapsedMs": 3466,
+        "memoryMB": 438
+      },
+      {
+        "elapsedMs": 5469,
+        "memoryMB": 438.9
+      },
+      {
+        "elapsedMs": 7477,
+        "memoryMB": 438.9
+      },
+      {
+        "elapsedMs": 9481,
+        "memoryMB": 438.8
+      },
+      {
+        "elapsedMs": 11505,
+        "memoryMB": 438.8
+      },
+      {
+        "elapsedMs": 13509,
+        "memoryMB": 439.7
+      },
+      {
+        "elapsedMs": 15508,
+        "memoryMB": 439.7
+      },
+      {
+        "elapsedMs": 17516,
+        "memoryMB": 439.7
+      },
+      {
+        "elapsedMs": 19522,
+        "memoryMB": 439.7
+      },
+      {
+        "elapsedMs": 21537,
+        "memoryMB": 439.7
+      },
+      {
+        "elapsedMs": 23543,
+        "memoryMB": 447.1
+      },
+      {
+        "elapsedMs": 25544,
+        "memoryMB": 447.1
+      },
+      {
+        "elapsedMs": 27547,
+        "memoryMB": 447.9
+      },
+      {
+        "elapsedMs": 29563,
+        "memoryMB": 447.9
+      },
+      {
+        "elapsedMs": 31584,
+        "memoryMB": 453.3
+      },
+      {
+        "elapsedMs": 33595,
+        "memoryMB": 453.3
+      },
+      {
+        "elapsedMs": 35594,
+        "memoryMB": 453.2
+      },
+      {
+        "elapsedMs": 37600,
+        "memoryMB": 463.9
+      },
+      {
+        "elapsedMs": 39610,
+        "memoryMB": 463.3
+      },
+      {
+        "elapsedMs": 41635,
+        "memoryMB": 463.3
+      },
+      {
+        "elapsedMs": 43641,
+        "memoryMB": 463.2
+      },
+      {
+        "elapsedMs": 45649,
+        "memoryMB": 463.2
+      },
+      {
+        "elapsedMs": 47656,
+        "memoryMB": 473.8
+      },
+      {
+        "elapsedMs": 49655,
+        "memoryMB": 468.2
+      },
+      {
+        "elapsedMs": 51674,
+        "memoryMB": 470.7
+      },
+      {
+        "elapsedMs": 53671,
+        "memoryMB": 470.7
+      },
+      {
+        "elapsedMs": 55675,
+        "memoryMB": 470.9
+      },
+      {
+        "elapsedMs": 57688,
+        "memoryMB": 474.6
+      },
+      {
+        "elapsedMs": 59687,
+        "memoryMB": 474.6
+      },
+      {
+        "elapsedMs": 61714,
+        "memoryMB": 474.5
+      },
+      {
+        "elapsedMs": 63710,
+        "memoryMB": 476.6
+      },
+      {
+        "elapsedMs": 65721,
+        "memoryMB": 476.6
+      },
+      {
+        "elapsedMs": 67734,
+        "memoryMB": 476.8
+      },
+      {
+        "elapsedMs": 69740,
+        "memoryMB": 476.5
+      },
+      {
+        "elapsedMs": 71763,
+        "memoryMB": 476.7
+      },
+      {
+        "elapsedMs": 73769,
+        "memoryMB": 476.7
+      },
+      {
+        "elapsedMs": 75775,
+        "memoryMB": 485
+      },
+      {
+        "elapsedMs": 77781,
+        "memoryMB": 485
+      },
+      {
+        "elapsedMs": 79790,
+        "memoryMB": 484.9
+      },
+      {
+        "elapsedMs": 81817,
+        "memoryMB": 484.9
+      },
+      {
+        "elapsedMs": 83822,
+        "memoryMB": 484.9
+      },
+      {
+        "elapsedMs": 85828,
+        "memoryMB": 487.1
+      },
+      {
+        "elapsedMs": 87833,
+        "memoryMB": 487.1
+      },
+      {
+        "elapsedMs": 89842,
+        "memoryMB": 492.9
+      },
+      {
+        "elapsedMs": 91860,
+        "memoryMB": 486.5
+      },
+      {
+        "elapsedMs": 93861,
+        "memoryMB": 487.1
+      },
+      {
+        "elapsedMs": 95874,
+        "memoryMB": 487.1
+      },
+      {
+        "elapsedMs": 97873,
+        "memoryMB": 497.8
+      },
+      {
+        "elapsedMs": 99889,
+        "memoryMB": 497.8
+      },
+      {
+        "elapsedMs": 101911,
+        "memoryMB": 498.2
+      },
+      {
+        "elapsedMs": 103919,
+        "memoryMB": 498.2
+      },
+      {
+        "elapsedMs": 105924,
+        "memoryMB": 499
+      },
+      {
+        "elapsedMs": 107929,
+        "memoryMB": 498.4
+      },
+      {
+        "elapsedMs": 109940,
+        "memoryMB": 498.3
+      },
+      {
+        "elapsedMs": 111957,
+        "memoryMB": 498.6
+      },
+      {
+        "elapsedMs": 113964,
+        "memoryMB": 498.6
+      },
+      {
+        "elapsedMs": 115966,
+        "memoryMB": 498.7
+      },
+      {
+        "elapsedMs": 117973,
+        "memoryMB": 499
+      },
+      {
+        "elapsedMs": 119977,
+        "memoryMB": 499
+      },
+      {
+        "elapsedMs": 121999,
+        "memoryMB": 499.4
+      },
+      {
+        "elapsedMs": 124007,
+        "memoryMB": 499.4
+      },
+      {
+        "elapsedMs": 126004,
+        "memoryMB": 499.2
+      },
+      {
+        "elapsedMs": 128017,
+        "memoryMB": 499.5
+      },
+      {
+        "elapsedMs": 130026,
+        "memoryMB": 499.5
+      },
+      {
+        "elapsedMs": 132042,
+        "memoryMB": 499.9
+      },
+      {
+        "elapsedMs": 134055,
+        "memoryMB": 499.9
+      },
+      {
+        "elapsedMs": 136053,
+        "memoryMB": 500
+      },
+      {
+        "elapsedMs": 138067,
+        "memoryMB": 500.2
+      },
+      {
+        "elapsedMs": 140067,
+        "memoryMB": 499.9
+      },
+      {
+        "elapsedMs": 142076,
+        "memoryMB": 500
+      },
+      {
+        "elapsedMs": 144083,
+        "memoryMB": 500
+      },
+      {
+        "elapsedMs": 146087,
+        "memoryMB": 499.9
+      },
+      {
+        "elapsedMs": 148097,
+        "memoryMB": 499.9
+      },
+      {
+        "elapsedMs": 150099,
+        "memoryMB": 499.9
+      },
+      {
+        "elapsedMs": 152128,
+        "memoryMB": 499.9
+      },
+      {
+        "elapsedMs": 154125,
+        "memoryMB": 500.3
+      },
+      {
+        "elapsedMs": 156138,
+        "memoryMB": 500.3
+      },
+      {
+        "elapsedMs": 158143,
+        "memoryMB": 500.9
+      },
+      {
+        "elapsedMs": 160156,
+        "memoryMB": 500.9
+      },
+      {
+        "elapsedMs": 162176,
+        "memoryMB": 500.8
+      },
+      {
+        "elapsedMs": 164174,
+        "memoryMB": 501.2
+      },
+      {
+        "elapsedMs": 166181,
+        "memoryMB": 501.2
+      },
+      {
+        "elapsedMs": 168187,
+        "memoryMB": 501.1
+      },
+      {
+        "elapsedMs": 170198,
+        "memoryMB": 501.1
+      },
+      {
+        "elapsedMs": 172206,
+        "memoryMB": 501.9
+      },
+      {
+        "elapsedMs": 174213,
+        "memoryMB": 501.9
+      },
+      {
+        "elapsedMs": 176222,
+        "memoryMB": 502.3
+      },
+      {
+        "elapsedMs": 178232,
+        "memoryMB": 502
+      },
+      {
+        "elapsedMs": 180243,
+        "memoryMB": 503
+      },
+      {
+        "elapsedMs": 182259,
+        "memoryMB": 503.4
+      },
+      {
+        "elapsedMs": 184267,
+        "memoryMB": 503.3
+      },
+      {
+        "elapsedMs": 186273,
+        "memoryMB": 503.4
+      },
+      {
+        "elapsedMs": 188280,
+        "memoryMB": 503.4
+      },
+      {
+        "elapsedMs": 190280,
+        "memoryMB": 503.5
+      },
+      {
+        "elapsedMs": 192298,
+        "memoryMB": 503.5
+      },
+      {
+        "elapsedMs": 194304,
+        "memoryMB": 503.7
+      },
+      {
+        "elapsedMs": 196312,
+        "memoryMB": 503.7
+      },
+      {
+        "elapsedMs": 198309,
+        "memoryMB": 503.7
+      },
+      {
+        "elapsedMs": 200315,
+        "memoryMB": 504.1
+      },
+      {
+        "elapsedMs": 202345,
+        "memoryMB": 504.1
+      },
+      {
+        "elapsedMs": 204346,
+        "memoryMB": 504.3
+      },
+      {
+        "elapsedMs": 206351,
+        "memoryMB": 504.2
+      },
+      {
+        "elapsedMs": 208354,
+        "memoryMB": 504.1
+      },
+      {
+        "elapsedMs": 210360,
+        "memoryMB": 504.1
+      },
+      {
+        "elapsedMs": 212368,
+        "memoryMB": 504.1
+      },
+      {
+        "elapsedMs": 214379,
+        "memoryMB": 504.1
+      },
+      {
+        "elapsedMs": 216384,
+        "memoryMB": 504.5
+      },
+      {
+        "elapsedMs": 218392,
+        "memoryMB": 504.5
+      },
+      {
+        "elapsedMs": 220401,
+        "memoryMB": 506
+      },
+      {
+        "elapsedMs": 222417,
+        "memoryMB": 506
+      },
+      {
+        "elapsedMs": 224424,
+        "memoryMB": 505.9
+      }
+    ]
+  },
+  "rust": {
+    "language": "rust",
+    "containerName": "bench-rust-app",
+    "startedAt": "2026-12-21T12:35:31.088132189-03:00",
+    "finishedAt": "2026-12-21T12:38:27.55620811-03:00",
+    "routes": [
+      {
+        "name": "POST /user/create-account",
+        "slug": "post_user_create_account",
+        "method": "POST",
+        "path": "/user/create-account",
+        "totalRequests": 40,
+        "concurrency": 10,
+        "successCount": 40,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 1679.968,
+        "throughputRps": 23.80996916932808,
+        "minLatencyMs": 250.794,
+        "maxLatencyMs": 814.677,
+        "avgLatencyMs": 399.459325,
+        "p50LatencyMs": 298.894,
+        "p95LatencyMs": 565.3727,
+        "p99LatencyMs": 721.6623899999998,
+        "avgRamMB": 16.849999999999998,
+        "peakRamMB": 17.68,
+        "ramSamples": [
+          {
+            "elapsedMs": 2009,
+            "memoryMB": 15.95
+          },
+          {
+            "elapsedMs": 4013,
+            "memoryMB": 17.68
+          },
+          {
+            "elapsedMs": 6010,
+            "memoryMB": 16.92
+          }
+        ]
+      },
+      {
+        "name": "POST /user/login",
+        "slug": "post_user_login",
+        "method": "POST",
+        "path": "/user/login",
+        "totalRequests": 40,
+        "concurrency": 10,
+        "successCount": 40,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 1479.202,
+        "throughputRps": 27.041594736081006,
+        "minLatencyMs": 278.02,
+        "maxLatencyMs": 556.21,
+        "avgLatencyMs": 342.23570000000007,
+        "p50LatencyMs": 294.972,
+        "p95LatencyMs": 523.6760499999999,
+        "p99LatencyMs": 555.79309,
+        "avgRamMB": 16.94666666666667,
+        "peakRamMB": 16.96,
+        "ramSamples": [
+          {
+            "elapsedMs": 2008,
+            "memoryMB": 16.92
+          },
+          {
+            "elapsedMs": 4014,
+            "memoryMB": 16.96
+          },
+          {
+            "elapsedMs": 6019,
+            "memoryMB": 16.96
+          }
+        ]
+      },
+      {
+        "name": "GET /user/me",
+        "slug": "get_user_me",
+        "method": "GET",
+        "path": "/user/me",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 21.774,
+        "throughputRps": 9185.06814700573,
+        "minLatencyMs": 0.805,
+        "maxLatencyMs": 6.52,
+        "avgLatencyMs": 2.101075,
+        "p50LatencyMs": 1.8185,
+        "p95LatencyMs": 3.83115,
+        "p99LatencyMs": 6.017149999999997,
+        "avgRamMB": 17.345,
+        "peakRamMB": 17.73,
+        "ramSamples": [
+          {
+            "elapsedMs": 2003,
+            "memoryMB": 16.96
+          },
+          {
+            "elapsedMs": 4007,
+            "memoryMB": 17.73
+          }
+        ]
+      },
+      {
+        "name": "DELETE /user/deslogin",
+        "slug": "delete_user_deslogin",
+        "method": "DELETE",
+        "path": "/user/deslogin",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 25.788,
+        "throughputRps": 7755.2874871499735,
+        "minLatencyMs": 0.585,
+        "maxLatencyMs": 4.699,
+        "avgLatencyMs": 2.4301550000000005,
+        "p50LatencyMs": 2.385,
+        "p95LatencyMs": 3.8146499999999994,
+        "p99LatencyMs": 4.5351599999999985,
+        "avgRamMB": 17.759999999999998,
+        "peakRamMB": 17.79,
+        "ramSamples": [
+          {
+            "elapsedMs": 2012,
+            "memoryMB": 17.73
+          },
+          {
+            "elapsedMs": 4026,
+            "memoryMB": 17.79
+          }
+        ]
+      },
+      {
+        "name": "POST /turma/create",
+        "slug": "post_turma_create",
+        "method": "POST",
+        "path": "/turma/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 69.987,
+        "throughputRps": 2857.6671982499192,
+        "minLatencyMs": 2.462,
+        "maxLatencyMs": 16.254,
+        "avgLatencyMs": 6.660260000000002,
+        "p50LatencyMs": 6.1505,
+        "p95LatencyMs": 11.366599999999982,
+        "p99LatencyMs": 15.976320000000001,
+        "avgRamMB": 17.81,
+        "peakRamMB": 17.83,
+        "ramSamples": [
+          {
+            "elapsedMs": 2006,
+            "memoryMB": 17.79
+          },
+          {
+            "elapsedMs": 4012,
+            "memoryMB": 17.83
+          }
+        ]
+      },
+      {
+        "name": "GET /turma",
+        "slug": "get_turma",
+        "method": "GET",
+        "path": "/turma",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 50.076,
+        "throughputRps": 3993.8635883510424,
+        "minLatencyMs": 1.761,
+        "maxLatencyMs": 14.716,
+        "avgLatencyMs": 4.713584999999998,
+        "p50LatencyMs": 3.8280000000000003,
+        "p95LatencyMs": 11.989099999999993,
+        "p99LatencyMs": 14.3601,
+        "avgRamMB": 17.875,
+        "peakRamMB": 17.92,
+        "ramSamples": [
+          {
+            "elapsedMs": 2005,
+            "memoryMB": 17.83
+          },
+          {
+            "elapsedMs": 4028,
+            "memoryMB": 17.92
+          }
+        ]
+      },
+      {
+        "name": "GET /turma/{id}",
+        "slug": "get_turma_id",
+        "method": "GET",
+        "path": "/turma/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 33.071,
+        "throughputRps": 6047.572259568333,
+        "minLatencyMs": 1.085,
+        "maxLatencyMs": 8.821,
+        "avgLatencyMs": 3.1754699999999985,
+        "p50LatencyMs": 2.6944999999999997,
+        "p95LatencyMs": 7.04845,
+        "p99LatencyMs": 8.421119999999998,
+        "avgRamMB": 17.925,
+        "peakRamMB": 17.93,
+        "ramSamples": [
+          {
+            "elapsedMs": 2004,
+            "memoryMB": 17.92
+          },
+          {
+            "elapsedMs": 4012,
+            "memoryMB": 17.93
+          }
+        ]
+      },
+      {
+        "name": "PUT /turma/{id}",
+        "slug": "put_turma_id",
+        "method": "PUT",
+        "path": "/turma/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 162.342,
+        "throughputRps": 1231.9655033889894,
+        "minLatencyMs": 2.101,
+        "maxLatencyMs": 49.816,
+        "avgLatencyMs": 15.406550000000012,
+        "p50LatencyMs": 15.015,
+        "p95LatencyMs": 25.746999999999993,
+        "p99LatencyMs": 36.58625999999992,
+        "avgRamMB": 17.935000000000002,
+        "peakRamMB": 17.94,
+        "ramSamples": [
+          {
+            "elapsedMs": 2004,
+            "memoryMB": 17.93
+          },
+          {
+            "elapsedMs": 4014,
+            "memoryMB": 17.94
+          }
+        ]
+      },
+      {
+        "name": "POST /professor/create",
+        "slug": "post_professor_create",
+        "method": "POST",
+        "path": "/professor/create",
+        "totalRequests": 40,
+        "concurrency": 10,
+        "successCount": 40,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 1487.346,
+        "throughputRps": 26.89353327000749,
+        "minLatencyMs": 284.487,
+        "maxLatencyMs": 583.528,
+        "avgLatencyMs": 349.5845750000001,
+        "p50LatencyMs": 299.49350000000004,
+        "p95LatencyMs": 565.00935,
+        "p99LatencyMs": 581.19892,
+        "avgRamMB": 17.94666666666667,
+        "peakRamMB": 17.95,
+        "ramSamples": [
+          {
+            "elapsedMs": 2013,
+            "memoryMB": 17.94
+          },
+          {
+            "elapsedMs": 4013,
+            "memoryMB": 17.95
+          },
+          {
+            "elapsedMs": 6015,
+            "memoryMB": 17.95
+          }
+        ]
+      },
+      {
+        "name": "GET /professor",
+        "slug": "get_professor",
+        "method": "GET",
+        "path": "/professor",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 78.973,
+        "throughputRps": 2532.497674945541,
+        "minLatencyMs": 2.472,
+        "maxLatencyMs": 15.489,
+        "avgLatencyMs": 7.508519999999999,
+        "p50LatencyMs": 7.1815,
+        "p95LatencyMs": 12.658849999999997,
+        "p99LatencyMs": 13.928999999999995,
+        "avgRamMB": 18.025,
+        "peakRamMB": 18.1,
+        "ramSamples": [
+          {
+            "elapsedMs": 2013,
+            "memoryMB": 17.95
+          },
+          {
+            "elapsedMs": 4013,
+            "memoryMB": 18.1
+          }
+        ]
+      },
+      {
+        "name": "GET /professor/{id}",
+        "slug": "get_professor_id",
+        "method": "GET",
+        "path": "/professor/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 31.701,
+        "throughputRps": 6308.8977002459105,
+        "minLatencyMs": 0.905,
+        "maxLatencyMs": 9.975,
+        "avgLatencyMs": 3.0337000000000005,
+        "p50LatencyMs": 2.6205,
+        "p95LatencyMs": 5.376099999999999,
+        "p99LatencyMs": 6.42003,
+        "avgRamMB": 18.105,
+        "peakRamMB": 18.11,
+        "ramSamples": [
+          {
+            "elapsedMs": 2022,
+            "memoryMB": 18.1
+          },
+          {
+            "elapsedMs": 4042,
+            "memoryMB": 18.11
+          }
+        ]
+      },
+      {
+        "name": "PUT /professor/{id}",
+        "slug": "put_professor_id",
+        "method": "PUT",
+        "path": "/professor/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 174.139,
+        "throughputRps": 1148.5064425985727,
+        "minLatencyMs": 2.178,
+        "maxLatencyMs": 40.016,
+        "avgLatencyMs": 16.734394999999996,
+        "p50LatencyMs": 15.8035,
+        "p95LatencyMs": 30.05104999999998,
+        "p99LatencyMs": 39.13864999999999,
+        "avgRamMB": 18.115000000000002,
+        "peakRamMB": 18.12,
+        "ramSamples": [
+          {
+            "elapsedMs": 1999,
+            "memoryMB": 18.11
+          },
+          {
+            "elapsedMs": 4006,
+            "memoryMB": 18.12
+          }
+        ]
+      },
+      {
+        "name": "DELETE /professor/{id}",
+        "slug": "delete_professor_id",
+        "method": "DELETE",
+        "path": "/professor/{id}",
+        "totalRequests": 40,
+        "concurrency": 10,
+        "successCount": 40,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 40.81,
+        "throughputRps": 980.1438297360788,
+        "minLatencyMs": 3.975,
+        "maxLatencyMs": 20.044,
+        "avgLatencyMs": 9.579899999999999,
+        "p50LatencyMs": 7.4775,
+        "p95LatencyMs": 18.467549999999996,
+        "p99LatencyMs": 20.03347,
+        "avgRamMB": 18.12,
+        "peakRamMB": 18.12,
+        "ramSamples": [
+          {
+            "elapsedMs": 2004,
+            "memoryMB": 18.12
+          },
+          {
+            "elapsedMs": 4017,
+            "memoryMB": 18.12
+          }
+        ]
+      },
+      {
+        "name": "POST /periodo/create",
+        "slug": "post_periodo_create",
+        "method": "POST",
+        "path": "/periodo/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 76.767,
+        "throughputRps": 2605.2528332091997,
+        "minLatencyMs": 2.472,
+        "maxLatencyMs": 22.186,
+        "avgLatencyMs": 7.375685000000002,
+        "p50LatencyMs": 6.4265,
+        "p95LatencyMs": 18.6506,
+        "p99LatencyMs": 21.68794,
+        "avgRamMB": 18.12,
+        "peakRamMB": 18.12,
+        "ramSamples": [
+          {
+            "elapsedMs": 2013,
+            "memoryMB": 18.12
+          },
+          {
+            "elapsedMs": 4018,
+            "memoryMB": 18.12
+          }
+        ]
+      },
+      {
+        "name": "GET /periodo",
+        "slug": "get_periodo",
+        "method": "GET",
+        "path": "/periodo",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 46.069,
+        "throughputRps": 4341.307896279035,
+        "minLatencyMs": 1.365,
+        "maxLatencyMs": 11.994,
+        "avgLatencyMs": 4.41476,
+        "p50LatencyMs": 3.598,
+        "p95LatencyMs": 10.482749999999998,
+        "p99LatencyMs": 11.287779999999994,
+        "avgRamMB": 18.145000000000003,
+        "peakRamMB": 18.17,
+        "ramSamples": [
+          {
+            "elapsedMs": 2004,
+            "memoryMB": 18.12
+          },
+          {
+            "elapsedMs": 4011,
+            "memoryMB": 18.17
+          }
+        ]
+      },
+      {
+        "name": "GET /periodo/{id}",
+        "slug": "get_periodo_id",
+        "method": "GET",
+        "path": "/periodo/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 34.523,
+        "throughputRps": 5793.139613448126,
+        "minLatencyMs": 0.886,
+        "maxLatencyMs": 10.653,
+        "avgLatencyMs": 3.3680449999999986,
+        "p50LatencyMs": 2.3725,
+        "p95LatencyMs": 7.424449999999998,
+        "p99LatencyMs": 10.076469999999997,
+        "avgRamMB": 18.175,
+        "peakRamMB": 18.18,
+        "ramSamples": [
+          {
+            "elapsedMs": 2020,
+            "memoryMB": 18.17
+          },
+          {
+            "elapsedMs": 4031,
+            "memoryMB": 18.18
+          }
+        ]
+      },
+      {
+        "name": "PUT /periodo/{id}",
+        "slug": "put_periodo_id",
+        "method": "PUT",
+        "path": "/periodo/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 160.069,
+        "throughputRps": 1249.4534265985344,
+        "minLatencyMs": 2.153,
+        "maxLatencyMs": 40.073,
+        "avgLatencyMs": 15.286245000000008,
+        "p50LatencyMs": 14.6485,
+        "p95LatencyMs": 25.56435,
+        "p99LatencyMs": 34.08870999999999,
+        "avgRamMB": 18.189999999999998,
+        "peakRamMB": 18.2,
+        "ramSamples": [
+          {
+            "elapsedMs": 2004,
+            "memoryMB": 18.18
+          },
+          {
+            "elapsedMs": 4011,
+            "memoryMB": 18.2
+          }
+        ]
+      },
+      {
+        "name": "PATCH /periodo/add-turma-in-periodo/{periodoId}",
+        "slug": "patch_periodo_add_turma_in_periodo_periodoid",
+        "method": "PATCH",
+        "path": "/periodo/add-turma-in-periodo/{periodoId}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 76.824,
+        "throughputRps": 2603.351593892251,
+        "minLatencyMs": 2.469,
+        "maxLatencyMs": 24.612,
+        "avgLatencyMs": 7.315134999999999,
+        "p50LatencyMs": 6.259,
+        "p95LatencyMs": 19.271449999999998,
+        "p99LatencyMs": 21.430099999999996,
+        "avgRamMB": 18.2,
+        "peakRamMB": 18.2,
+        "ramSamples": [
+          {
+            "elapsedMs": 1995,
+            "memoryMB": 18.2
+          },
+          {
+            "elapsedMs": 4004,
+            "memoryMB": 18.2
+          }
+        ]
+      },
+      {
+        "name": "DELETE /periodo/{id}",
+        "slug": "delete_periodo_id",
+        "method": "DELETE",
+        "path": "/periodo/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 81.425,
+        "throughputRps": 2456.2198462170577,
+        "minLatencyMs": 2.883,
+        "maxLatencyMs": 18.797,
+        "avgLatencyMs": 7.852559999999998,
+        "p50LatencyMs": 7.322,
+        "p95LatencyMs": 14.57639999999997,
+        "p99LatencyMs": 18.737479999999998,
+        "avgRamMB": 18.2,
+        "peakRamMB": 18.2,
+        "ramSamples": [
+          {
+            "elapsedMs": 2010,
+            "memoryMB": 18.2
+          },
+          {
+            "elapsedMs": 4022,
+            "memoryMB": 18.2
+          }
+        ]
+      },
+      {
+        "name": "POST /materia/create",
+        "slug": "post_materia_create",
+        "method": "POST",
+        "path": "/materia/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 84.523,
+        "throughputRps": 2366.2129867351878,
+        "minLatencyMs": 2.748,
+        "maxLatencyMs": 21.064,
+        "avgLatencyMs": 8.138469999999998,
+        "p50LatencyMs": 7.175000000000001,
+        "p95LatencyMs": 17.416399999999996,
+        "p99LatencyMs": 20.490149999999996,
+        "avgRamMB": 18.2,
+        "peakRamMB": 18.2,
+        "ramSamples": [
+          {
+            "elapsedMs": 2005,
+            "memoryMB": 18.2
+          },
+          {
+            "elapsedMs": 4012,
+            "memoryMB": 18.2
+          }
+        ]
+      },
+      {
+        "name": "GET /materia",
+        "slug": "get_materia",
+        "method": "GET",
+        "path": "/materia",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 149.04,
+        "throughputRps": 1341.9181473274086,
+        "minLatencyMs": 5.847,
+        "maxLatencyMs": 32.193,
+        "avgLatencyMs": 14.082969999999994,
+        "p50LatencyMs": 13.4745,
+        "p95LatencyMs": 23.23935,
+        "p99LatencyMs": 28.21502,
+        "avgRamMB": 18.27,
+        "peakRamMB": 18.34,
+        "ramSamples": [
+          {
+            "elapsedMs": 2004,
+            "memoryMB": 18.2
+          },
+          {
+            "elapsedMs": 4013,
+            "memoryMB": 18.34
+          }
+        ]
+      },
+      {
+        "name": "GET /materia/{id}",
+        "slug": "get_materia_id",
+        "method": "GET",
+        "path": "/materia/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 38.722,
+        "throughputRps": 5164.943237015578,
+        "minLatencyMs": 1.372,
+        "maxLatencyMs": 8.86,
+        "avgLatencyMs": 3.6533450000000003,
+        "p50LatencyMs": 3.245,
+        "p95LatencyMs": 6.244599999999998,
+        "p99LatencyMs": 7.46947999999999,
+        "avgRamMB": 18.34,
+        "peakRamMB": 18.34,
+        "ramSamples": [
+          {
+            "elapsedMs": 2005,
+            "memoryMB": 18.34
+          },
+          {
+            "elapsedMs": 4008,
+            "memoryMB": 18.34
+          }
+        ]
+      },
+      {
+        "name": "PUT /materia/{id}",
+        "slug": "put_materia_id",
+        "method": "PUT",
+        "path": "/materia/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 163.999,
+        "throughputRps": 1219.5145003017992,
+        "minLatencyMs": 3.417,
+        "maxLatencyMs": 35.601,
+        "avgLatencyMs": 15.723710000000006,
+        "p50LatencyMs": 15.2505,
+        "p95LatencyMs": 25.296149999999994,
+        "p99LatencyMs": 29.313059999999993,
+        "avgRamMB": 18.34,
+        "peakRamMB": 18.34,
+        "ramSamples": [
+          {
+            "elapsedMs": 2013,
+            "memoryMB": 18.34
+          },
+          {
+            "elapsedMs": 4032,
+            "memoryMB": 18.34
+          }
+        ]
+      },
+      {
+        "name": "PATCH /materia/change-turma-materia/{materiaId}",
+        "slug": "patch_materia_change_turma_materia_materiaid",
+        "method": "PATCH",
+        "path": "/materia/change-turma-materia/{materiaId}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 157.742,
+        "throughputRps": 1267.8869046909635,
+        "minLatencyMs": 1.921,
+        "maxLatencyMs": 34.615,
+        "avgLatencyMs": 15.079554999999994,
+        "p50LatencyMs": 15.0905,
+        "p95LatencyMs": 25.619249999999983,
+        "p99LatencyMs": 30.25750999999998,
+        "avgRamMB": 18.34,
+        "peakRamMB": 18.34,
+        "ramSamples": [
+          {
+            "elapsedMs": 2006,
+            "memoryMB": 18.34
+          },
+          {
+            "elapsedMs": 4013,
+            "memoryMB": 18.34
+          }
+        ]
+      },
+      {
+        "name": "PATCH /materia/add-periodo-in-materia/{materiaId}",
+        "slug": "patch_materia_add_periodo_in_materia_materiaid",
+        "method": "PATCH",
+        "path": "/materia/add-periodo-in-materia/{materiaId}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 87.678,
+        "throughputRps": 2281.051373531093,
+        "minLatencyMs": 2.847,
+        "maxLatencyMs": 27.304,
+        "avgLatencyMs": 8.413054999999998,
+        "p50LatencyMs": 6.8945,
+        "p95LatencyMs": 23.330099999999998,
+        "p99LatencyMs": 26.308669999999992,
+        "avgRamMB": 18.34,
+        "peakRamMB": 18.34,
+        "ramSamples": [
+          {
+            "elapsedMs": 2007,
+            "memoryMB": 18.34
+          },
+          {
+            "elapsedMs": 4008,
+            "memoryMB": 18.34
+          }
+        ]
+      },
+      {
+        "name": "GET /materia/grid-materias/get",
+        "slug": "get_materia_grid_materias_get",
+        "method": "GET",
+        "path": "/materia/grid-materias/get",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 39.518,
+        "throughputRps": 5060.911613911555,
+        "minLatencyMs": 1.015,
+        "maxLatencyMs": 10.532,
+        "avgLatencyMs": 3.820694999999998,
+        "p50LatencyMs": 3.264,
+        "p95LatencyMs": 7.0787499999999985,
+        "p99LatencyMs": 8.816599999999989,
+        "avgRamMB": 18.34,
+        "peakRamMB": 18.34,
+        "ramSamples": [
+          {
+            "elapsedMs": 2019,
+            "memoryMB": 18.34
+          },
+          {
+            "elapsedMs": 4028,
+            "memoryMB": 18.34
+          }
+        ]
+      },
+      {
+        "name": "GET /materia/grid-materia/get-periodos",
+        "slug": "get_materia_grid_materia_get_periodos",
+        "method": "GET",
+        "path": "/materia/grid-materia/get-periodos",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 59.222,
+        "throughputRps": 3377.0795718295367,
+        "minLatencyMs": 1.925,
+        "maxLatencyMs": 19.733,
+        "avgLatencyMs": 5.653765000000002,
+        "p50LatencyMs": 4.7265,
+        "p95LatencyMs": 10.651599999999998,
+        "p99LatencyMs": 13.581429999999992,
+        "avgRamMB": 18.34,
+        "peakRamMB": 18.34,
+        "ramSamples": [
+          {
+            "elapsedMs": 2009,
+            "memoryMB": 18.34
+          },
+          {
+            "elapsedMs": 4013,
+            "memoryMB": 18.34
+          }
+        ]
+      },
+      {
+        "name": "GET /materia/materias-of-aluno/{alunoId}",
+        "slug": "get_materia_materias_of_aluno_alunoid",
+        "method": "GET",
+        "path": "/materia/materias-of-aluno/{alunoId}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 147.025,
+        "throughputRps": 1360.3120022490855,
+        "minLatencyMs": 5.004,
+        "maxLatencyMs": 27.737,
+        "avgLatencyMs": 13.938374999999999,
+        "p50LatencyMs": 13.59,
+        "p95LatencyMs": 21.94724999999999,
+        "p99LatencyMs": 26.659159999999996,
+        "avgRamMB": 18.395,
+        "peakRamMB": 18.45,
+        "ramSamples": [
+          {
+            "elapsedMs": 1998,
+            "memoryMB": 18.34
+          },
+          {
+            "elapsedMs": 4011,
+            "memoryMB": 18.45
+          }
+        ]
+      },
+      {
+        "name": "DELETE /materia/{id}",
+        "slug": "delete_materia_id",
+        "method": "DELETE",
+        "path": "/materia/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 75.024,
+        "throughputRps": 2665.7923223288403,
+        "minLatencyMs": 2.402,
+        "maxLatencyMs": 19.122,
+        "avgLatencyMs": 7.24354,
+        "p50LatencyMs": 6.621499999999999,
+        "p95LatencyMs": 16.304949999999995,
+        "p99LatencyMs": 18.08339999999999,
+        "avgRamMB": 18.45,
+        "peakRamMB": 18.45,
+        "ramSamples": [
+          {
+            "elapsedMs": 2017,
+            "memoryMB": 18.45
+          },
+          {
+            "elapsedMs": 4019,
+            "memoryMB": 18.45
+          }
+        ]
+      },
+      {
+        "name": "POST /aluno/create",
+        "slug": "post_aluno_create",
+        "method": "POST",
+        "path": "/aluno/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 85.322,
+        "throughputRps": 2344.051760038296,
+        "minLatencyMs": 2.733,
+        "maxLatencyMs": 22.603,
+        "avgLatencyMs": 8.337615000000003,
+        "p50LatencyMs": 6.970000000000001,
+        "p95LatencyMs": 17.577349999999996,
+        "p99LatencyMs": 21.195919999999987,
+        "avgRamMB": 18.45,
+        "peakRamMB": 18.45,
+        "ramSamples": [
+          {
+            "elapsedMs": 2001,
+            "memoryMB": 18.45
+          },
+          {
+            "elapsedMs": 4013,
+            "memoryMB": 18.45
+          }
+        ]
+      },
+      {
+        "name": "GET /aluno",
+        "slug": "get_aluno",
+        "method": "GET",
+        "path": "/aluno",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 41.913,
+        "throughputRps": 4771.712676474636,
+        "minLatencyMs": 1.362,
+        "maxLatencyMs": 11.445,
+        "avgLatencyMs": 4.00329,
+        "p50LatencyMs": 3.4565,
+        "p95LatencyMs": 8.242749999999985,
+        "p99LatencyMs": 10.007559999999996,
+        "avgRamMB": 18.46,
+        "peakRamMB": 18.47,
+        "ramSamples": [
+          {
+            "elapsedMs": 2009,
+            "memoryMB": 18.45
+          },
+          {
+            "elapsedMs": 4026,
+            "memoryMB": 18.47
+          }
+        ]
+      },
+      {
+        "name": "GET /aluno/{id}",
+        "slug": "get_aluno_id",
+        "method": "GET",
+        "path": "/aluno/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 31.041,
+        "throughputRps": 6443.063788940952,
+        "minLatencyMs": 0.897,
+        "maxLatencyMs": 7.089,
+        "avgLatencyMs": 3.0015149999999995,
+        "p50LatencyMs": 2.62,
+        "p95LatencyMs": 6.299149999999998,
+        "p99LatencyMs": 6.776479999999999,
+        "avgRamMB": 18.475,
+        "peakRamMB": 18.48,
+        "ramSamples": [
+          {
+            "elapsedMs": 2004,
+            "memoryMB": 18.47
+          },
+          {
+            "elapsedMs": 4011,
+            "memoryMB": 18.48
+          }
+        ]
+      },
+      {
+        "name": "PUT /aluno/{id}",
+        "slug": "put_aluno_id",
+        "method": "PUT",
+        "path": "/aluno/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 160.914,
+        "throughputRps": 1242.8981189886651,
+        "minLatencyMs": 2.097,
+        "maxLatencyMs": 38.464,
+        "avgLatencyMs": 15.42125,
+        "p50LatencyMs": 14.758,
+        "p95LatencyMs": 26.003149999999987,
+        "p99LatencyMs": 31.53533999999999,
+        "avgRamMB": 18.48,
+        "peakRamMB": 18.48,
+        "ramSamples": [
+          {
+            "elapsedMs": 2010,
+            "memoryMB": 18.48
+          },
+          {
+            "elapsedMs": 4019,
+            "memoryMB": 18.48
+          }
+        ]
+      },
+      {
+        "name": "PATCH /aluno/turma/change",
+        "slug": "patch_aluno_turma_change",
+        "method": "PATCH",
+        "path": "/aluno/turma/change",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 74.722,
+        "throughputRps": 2676.5756351694654,
+        "minLatencyMs": 3.267,
+        "maxLatencyMs": 12.856,
+        "avgLatencyMs": 7.020194999999997,
+        "p50LatencyMs": 6.904999999999999,
+        "p95LatencyMs": 10.222099999999996,
+        "p99LatencyMs": 11.516829999999995,
+        "avgRamMB": 18.48,
+        "peakRamMB": 18.48,
+        "ramSamples": [
+          {
+            "elapsedMs": 2015,
+            "memoryMB": 18.48
+          },
+          {
+            "elapsedMs": 4021,
+            "memoryMB": 18.48
+          }
+        ]
+      },
+      {
+        "name": "GET /aluno/overview/{id}",
+        "slug": "get_aluno_overview_id",
+        "method": "GET",
+        "path": "/aluno/overview/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 47.601,
+        "throughputRps": 4201.512611764437,
+        "minLatencyMs": 1.53,
+        "maxLatencyMs": 11.755,
+        "avgLatencyMs": 4.561105,
+        "p50LatencyMs": 3.833,
+        "p95LatencyMs": 9.66115,
+        "p99LatencyMs": 11.559619999999999,
+        "avgRamMB": 18.48,
+        "peakRamMB": 18.48,
+        "ramSamples": [
+          {
+            "elapsedMs": 2002,
+            "memoryMB": 18.48
+          },
+          {
+            "elapsedMs": 4013,
+            "memoryMB": 18.48
+          }
+        ]
+      },
+      {
+        "name": "POST /aluno/nota-aluno/create",
+        "slug": "post_aluno_nota_aluno_create",
+        "method": "POST",
+        "path": "/aluno/nota-aluno/create",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 88.218,
+        "throughputRps": 2267.0978626345454,
+        "minLatencyMs": 2.783,
+        "maxLatencyMs": 24.025,
+        "avgLatencyMs": 8.46341,
+        "p50LatencyMs": 7.3285,
+        "p95LatencyMs": 21.51565,
+        "p99LatencyMs": 23.97304,
+        "avgRamMB": 18.48,
+        "peakRamMB": 18.48,
+        "ramSamples": [
+          {
+            "elapsedMs": 2016,
+            "memoryMB": 18.48
+          },
+          {
+            "elapsedMs": 4028,
+            "memoryMB": 18.48
+          }
+        ]
+      },
+      {
+        "name": "GET /aluno/nota-aluno/details",
+        "slug": "get_aluno_nota_aluno_details",
+        "method": "GET",
+        "path": "/aluno/nota-aluno/details",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 40.821,
+        "throughputRps": 4899.3468386768545,
+        "minLatencyMs": 1.169,
+        "maxLatencyMs": 11.213,
+        "avgLatencyMs": 3.891664999999999,
+        "p50LatencyMs": 3.4775,
+        "p95LatencyMs": 7.376299999999999,
+        "p99LatencyMs": 9.407419999999986,
+        "avgRamMB": 18.48,
+        "peakRamMB": 18.48,
+        "ramSamples": [
+          {
+            "elapsedMs": 2007,
+            "memoryMB": 18.48
+          },
+          {
+            "elapsedMs": 4016,
+            "memoryMB": 18.48
+          }
+        ]
+      },
+      {
+        "name": "DELETE /aluno/{id}",
+        "slug": "delete_aluno_id",
+        "method": "DELETE",
+        "path": "/aluno/{id}",
+        "totalRequests": 200,
+        "concurrency": 20,
+        "successCount": 200,
+        "errorCount": 0,
+        "successRate": 100,
+        "durationMs": 74.169,
+        "throughputRps": 2696.5279452246727,
+        "minLatencyMs": 2.4,
+        "maxLatencyMs": 25.048,
+        "avgLatencyMs": 7.168479999999999,
+        "p50LatencyMs": 6.0075,
+        "p95LatencyMs": 22.462449999999997,
+        "p99LatencyMs": 24.466030000000003,
+        "avgRamMB": 18.48,
+        "peakRamMB": 18.48,
+        "ramSamples": [
+          {
+            "elapsedMs": 2006,
+            "memoryMB": 18.48
+          },
+          {
+            "elapsedMs": 4021,
+            "memoryMB": 18.48
+          }
+        ]
+      }
+    ],
+    "overallAvgLatencyMs": 35.943464342105266,
+    "overallP50LatencyMs": 30.09601315789473,
+    "overallP95LatencyMs": 57.549132894736815,
+    "overallP99LatencyMs": 65.81612789473685,
+    "overallAvgThroughputRps": 3126.7460535761397,
+    "overallAvgRamMB": 18.091097560975623,
+    "overallPeakRamMB": 18.48,
+    "overallSuccessRate": 100,
+    "timelineRamSamples": [
+      {
+        "elapsedMs": 1495,
+        "memoryMB": 15.95
+      },
+      {
+        "elapsedMs": 3503,
+        "memoryMB": 15.95
+      },
+      {
+        "elapsedMs": 5508,
+        "memoryMB": 17.68
+      },
+      {
+        "elapsedMs": 7506,
+        "memoryMB": 16.92
+      },
+      {
+        "elapsedMs": 9513,
+        "memoryMB": 16.92
+      },
+      {
+        "elapsedMs": 11521,
+        "memoryMB": 16.96
+      },
+      {
+        "elapsedMs": 13524,
+        "memoryMB": 16.96
+      },
+      {
+        "elapsedMs": 15528,
+        "memoryMB": 16.96
+      },
+      {
+        "elapsedMs": 17533,
+        "memoryMB": 17.73
+      },
+      {
+        "elapsedMs": 19545,
+        "memoryMB": 17.73
+      },
+      {
+        "elapsedMs": 21560,
+        "memoryMB": 17.79
+      },
+      {
+        "elapsedMs": 23567,
+        "memoryMB": 17.79
+      },
+      {
+        "elapsedMs": 25573,
+        "memoryMB": 17.83
+      },
+      {
+        "elapsedMs": 27580,
+        "memoryMB": 17.83
+      },
+      {
+        "elapsedMs": 29598,
+        "memoryMB": 17.92
+      },
+      {
+        "elapsedMs": 31609,
+        "memoryMB": 17.92
+      },
+      {
+        "elapsedMs": 33614,
+        "memoryMB": 17.93
+      },
+      {
+        "elapsedMs": 35618,
+        "memoryMB": 17.93
+      },
+      {
+        "elapsedMs": 37631,
+        "memoryMB": 17.94
+      },
+      {
+        "elapsedMs": 39642,
+        "memoryMB": 17.94
+      },
+      {
+        "elapsedMs": 41640,
+        "memoryMB": 17.95
+      },
+      {
+        "elapsedMs": 43644,
+        "memoryMB": 17.95
+      },
+      {
+        "elapsedMs": 45657,
+        "memoryMB": 17.95
+      },
+      {
+        "elapsedMs": 47658,
+        "memoryMB": 18.1
+      },
+      {
+        "elapsedMs": 49680,
+        "memoryMB": 18.1
+      },
+      {
+        "elapsedMs": 51701,
+        "memoryMB": 18.11
+      },
+      {
+        "elapsedMs": 53701,
+        "memoryMB": 18.11
+      },
+      {
+        "elapsedMs": 55707,
+        "memoryMB": 18.12
+      },
+      {
+        "elapsedMs": 57713,
+        "memoryMB": 18.12
+      },
+      {
+        "elapsedMs": 59723,
+        "memoryMB": 18.12
+      },
+      {
+        "elapsedMs": 61736,
+        "memoryMB": 18.12
+      },
+      {
+        "elapsedMs": 63743,
+        "memoryMB": 18.12
+      },
+      {
+        "elapsedMs": 65747,
+        "memoryMB": 18.12
+      },
+      {
+        "elapsedMs": 67755,
+        "memoryMB": 18.17
+      },
+      {
+        "elapsedMs": 69775,
+        "memoryMB": 18.17
+      },
+      {
+        "elapsedMs": 71785,
+        "memoryMB": 18.18
+      },
+      {
+        "elapsedMs": 73794,
+        "memoryMB": 18.18
+      },
+      {
+        "elapsedMs": 75798,
+        "memoryMB": 18.2
+      },
+      {
+        "elapsedMs": 77793,
+        "memoryMB": 18.2
+      },
+      {
+        "elapsedMs": 79802,
+        "memoryMB": 18.2
+      },
+      {
+        "elapsedMs": 81814,
+        "memoryMB": 18.2
+      },
+      {
+        "elapsedMs": 83824,
+        "memoryMB": 18.2
+      },
+      {
+        "elapsedMs": 85832,
+        "memoryMB": 18.2
+      },
+      {
+        "elapsedMs": 87835,
+        "memoryMB": 18.2
+      },
+      {
+        "elapsedMs": 89841,
+        "memoryMB": 18.2
+      },
+      {
+        "elapsedMs": 91850,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 93856,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 95859,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 97872,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 99890,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 101896,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 103904,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 105910,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 107913,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 109932,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 111942,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 113951,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 115957,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 117954,
+        "memoryMB": 18.34
+      },
+      {
+        "elapsedMs": 119967,
+        "memoryMB": 18.45
+      },
+      {
+        "elapsedMs": 121985,
+        "memoryMB": 18.45
+      },
+      {
+        "elapsedMs": 123988,
+        "memoryMB": 18.45
+      },
+      {
+        "elapsedMs": 125988,
+        "memoryMB": 18.45
+      },
+      {
+        "elapsedMs": 128001,
+        "memoryMB": 18.45
+      },
+      {
+        "elapsedMs": 130011,
+        "memoryMB": 18.45
+      },
+      {
+        "elapsedMs": 132027,
+        "memoryMB": 18.47
+      },
+      {
+        "elapsedMs": 134032,
+        "memoryMB": 18.47
+      },
+      {
+        "elapsedMs": 136040,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 138049,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 140060,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 142077,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 144082,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 146084,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 148094,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 150112,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 152125,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 154130,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 156141,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 158146,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 160159,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 162170,
+        "memoryMB": 18.48
+      },
+      {
+        "elapsedMs": 164176,
+        "memoryMB": 18.48
+      }
+    ]
+  },
+  "javaLoc": {
+    "language": "Java",
+    "rootDir": "repos/java-alunos/src/main/java/com/alunos/scholl",
+    "extension": ".java",
+    "fileCount": 101,
+    "totalLines": 3708,
+    "codeLines": 3003,
+    "blankLines": 705,
+    "commentLines": 0
+  },
+  "rustLoc": {
+    "language": "Rust",
+    "rootDir": "repos/rust-alunos/src",
+    "extension": ".rs",
+    "fileCount": 91,
+    "totalLines": 4280,
+    "codeLines": 3770,
+    "blankLines": 509,
+    "commentLines": 1
+  }
+}

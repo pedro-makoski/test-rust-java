@@ -1,0 +1,31 @@
+services:
+  app:
+    build:
+      context: ../repos/java-alunos
+      dockerfile: Dockerfile
+    container_name: bench-java-app
+    ports:
+      - "18080:8080"
+    environment:
+      SERVER_PORT: 8080
+      SPRING_PROFILES_ACTIVE: prod
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/alunos
+      SPRING_DATASOURCE_USERNAME: bench
+      SPRING_DATASOURCE_PASSWORD: benchpass
+      JWT_SECRET: benchmark-secret-key-123456
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:17-alpine
+    container_name: bench-java-postgres
+    environment:
+      POSTGRES_DB: alunos
+      POSTGRES_USER: bench
+      POSTGRES_PASSWORD: benchpass
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bench -d alunos"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
