@@ -23,12 +23,10 @@ type CreateTurmaResponse struct {
 	IDTurma string `json:"idTurma"`
 }
 
-// CreateTurma executes POST /turma/create.
 func CreateTurma(ctx context.Context, auth AuthContext, req CreateTurmaRequest) RouteResult {
 	return doJSONRequest(ctx, auth, http.MethodPost, "/turma/create", req)
 }
 
-// GetTurmas executes GET /turma.
 func GetTurmas(ctx context.Context, auth AuthContext, nome string, pageNumber int) RouteResult {
 	q := url.Values{}
 	q.Set("nome", nome)
@@ -36,12 +34,10 @@ func GetTurmas(ctx context.Context, auth AuthContext, nome string, pageNumber in
 	return doJSONRequest(ctx, auth, http.MethodGet, "/turma?"+q.Encode(), nil)
 }
 
-// GetTurmaByID executes GET /turma/{id}.
 func GetTurmaByID(ctx context.Context, auth AuthContext, id string) RouteResult {
 	return doJSONRequest(ctx, auth, http.MethodGet, "/turma/"+url.PathEscape(id), nil)
 }
 
-// PutTurma executes PUT /turma/{id}.
 func PutTurma(ctx context.Context, auth AuthContext, id string, req PutTurmaRequest) RouteResult {
 	return doJSONRequest(ctx, auth, http.MethodPut, "/turma/"+url.PathEscape(id), req)
 }

@@ -25,12 +25,10 @@ type CreateProfessorResponse struct {
 	ProfessorID string `json:"professorId"`
 }
 
-// CreateProfessor executes POST /professor/create.
 func CreateProfessor(ctx context.Context, auth AuthContext, req CreateProfessorRequest) RouteResult {
 	return doJSONRequest(ctx, auth, http.MethodPost, "/professor/create", req)
 }
 
-// GetProfessores executes GET /professor.
 func GetProfessores(ctx context.Context, auth AuthContext, term string, pageNumber int) RouteResult {
 	q := url.Values{}
 	q.Set("term", term)
@@ -38,17 +36,14 @@ func GetProfessores(ctx context.Context, auth AuthContext, term string, pageNumb
 	return doJSONRequest(ctx, auth, http.MethodGet, "/professor?"+q.Encode(), nil)
 }
 
-// GetProfessorByID executes GET /professor/{id}.
 func GetProfessorByID(ctx context.Context, auth AuthContext, id string) RouteResult {
 	return doJSONRequest(ctx, auth, http.MethodGet, "/professor/"+url.PathEscape(id), nil)
 }
 
-// PutProfessor executes PUT /professor/{id}.
 func PutProfessor(ctx context.Context, auth AuthContext, id string, req PutProfessorRequest) RouteResult {
 	return doJSONRequest(ctx, auth, http.MethodPut, "/professor/"+url.PathEscape(id), req)
 }
 
-// DeleteProfessor executes DELETE /professor/{id}.
 func DeleteProfessor(ctx context.Context, auth AuthContext, id string) RouteResult {
 	return doJSONRequest(ctx, auth, http.MethodDelete, "/professor/"+url.PathEscape(id), nil)
 }

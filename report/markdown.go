@@ -9,7 +9,6 @@ import (
 	"github.com/pedro-makoski/test-rust-java/compare"
 )
 
-// GenerateREADME writes the final comparative report in Portuguese (PT-BR) to readmePath.
 func GenerateREADME(rep compare.BenchmarkReport, readmePath string) error {
 	var b strings.Builder
 

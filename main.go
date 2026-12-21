@@ -147,7 +147,6 @@ func runIsolatedBackend(ctx context.Context, label, composeFile, projectName, _ 
 	fmt.Printf("Starting isolated benchmark for: %s\n", label)
 	fmt.Printf("========================================\n")
 
-	// Ensure clean state before starting.
 	_ = compare.ComposeDown(ctx, composeFile, projectName)
 
 	defer func() {

@@ -12,7 +12,6 @@ import (
 	"time"
 )
 
-// ComposeUp builds and starts a docker-compose stack in detached mode.
 func ComposeUp(ctx context.Context, composeFile, projectName string) error {
 	cmd := exec.CommandContext(ctx, "docker", "compose", "-p", projectName, "-f", composeFile, "up", "-d", "--build")
 	var out bytes.Buffer
@@ -24,7 +23,6 @@ func ComposeUp(ctx context.Context, composeFile, projectName string) error {
 	return nil
 }
 
-// ComposeDown stops and removes containers, networks, and volumes for a docker-compose stack.
 func ComposeDown(ctx context.Context, composeFile, projectName string) error {
 	cmd := exec.CommandContext(ctx, "docker", "compose", "-p", projectName, "-f", composeFile, "down", "-v", "--remove-orphans")
 	var out bytes.Buffer
@@ -36,7 +34,6 @@ func ComposeDown(ctx context.Context, composeFile, projectName string) error {
 	return nil
 }
 
-// WaitForHTTPReady polls baseURL/user/me until the HTTP server responds with any status code.
 func WaitForHTTPReady(ctx context.Context, baseURL string, timeout time.Duration) error {
 	deadline := time.Now().Add(timeout)
 	client := &http.Client{Timeout: 2 * time.Second}
@@ -61,7 +58,6 @@ func WaitForHTTPReady(ctx context.Context, baseURL string, timeout time.Duration
 	return fmt.Errorf("timed out after %s waiting for %s to become ready", timeout, baseURL)
 }
 
-// DockerVersion returns the installed Docker engine version string.
 func DockerVersion() string {
 	out, err := exec.Command("docker", "--version").Output()
 	if err != nil {
@@ -70,7 +66,6 @@ func DockerVersion() string {
 	return strings.TrimSpace(string(out))
 }
 
-// RAMMonitor continuously samples container memory usage at a fixed polling interval.
 type RAMMonitor struct {
 	containerName string
 	interval      time.Duration
@@ -81,7 +76,6 @@ type RAMMonitor struct {
 	doneCh        chan struct{}
 }
 
-// StartRAMMonitor launches background memory polling for containerName.
 func StartRAMMonitor(containerName string, interval time.Duration) *RAMMonitor {
 	m := &RAMMonitor{
 		containerName: containerName,
@@ -91,7 +85,6 @@ func StartRAMMonitor(containerName string, interval time.Duration) *RAMMonitor {
 		doneCh:        make(chan struct{}),
 	}
 
-	// Capture an immediate baseline sample.
 	m.recordOnce()
 
 	go func() {
@@ -113,7 +106,6 @@ func StartRAMMonitor(containerName string, interval time.Duration) *RAMMonitor {
 	return m
 }
 
-// Stop halts polling and returns all collected RAM samples.
 func (m *RAMMonitor) Stop() []RAMSample {
 	close(m.stopCh)
 	<-m.doneCh
@@ -145,7 +137,7 @@ func sampleContainerMemoryMB(containerName string) (float64, error) {
 		return 0, err
 	}
 	raw := strings.TrimSpace(string(out))
-	// Format is e.g. "128.4MiB / 7.77GiB" or "12.5MB / 8GB"
+
 	parts := strings.Split(raw, "/")
 	if len(parts) == 0 {
 		return 0, fmt.Errorf("unexpected MemUsage format: %q", raw)

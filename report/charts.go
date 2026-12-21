@@ -13,11 +13,10 @@ import (
 )
 
 var (
-	javaColor = color.RGBA{R: 224, G: 108, B: 43, A: 255} // Warm orange for Java
-	rustColor = color.RGBA{R: 43, G: 124, B: 224, A: 255} // Steel blue for Rust
+	javaColor = color.RGBA{R: 224, G: 108, B: 43, A: 255}
+	rustColor = color.RGBA{R: 43, G: 124, B: 224, A: 255}
 )
 
-// GenerateAllCharts produces overall summary charts and per-route charts inside outDir.
 func GenerateAllCharts(rep compare.BenchmarkReport, outDir string) error {
 	if err := os.MkdirAll(outDir, 0o755); err != nil {
 		return fmt.Errorf("create reports dir: %w", err)
