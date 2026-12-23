@@ -13,7 +13,7 @@ func GenerateREADME(rep compare.BenchmarkReport, readmePath string) error {
 	var b strings.Builder
 
 	b.WriteString("# Benchmark Comparativo: Java (`java-alunos`) vs. Rust (`rust-alunos`)\n\n")
-	b.WriteString("Suíte automatizada de benchmark, monitoramento de recursos e análise de volume de código desenvolvida em **Go** para comparar duas APIs REST equivalentes construídas em **Java (Spring Boot 3 / JVM 21)** e **Rust (Axum 0.8 / Diesel / Tokio)**.\n\n")
+	b.WriteString("Suíte automatizada de benchmark, monitoramento de recursos e análise de volume de código desenvolvida em **Go** para comparar duas APIs REST equivalentes construídas em **Java (Spring Boot 4 / GraalVM Native Image 25 / Virtual Threads / `-Xmx128m`)** e **Rust (Axum 0.8 / Diesel / Tokio)**.\n\n")
 
 	b.WriteString("## 1. Visão Geral e Metodologia\n\n")
 	b.WriteString("- **Cobertura de Rotas:** Todas as **38 rotas HTTP** expostas por ambos os serviços (`user`, `turma`, `professor`, `periodo`, `materia` e `aluno`) foram mapeadas e testadas com payloads e parâmetros idênticos.\n")
@@ -31,7 +31,7 @@ func GenerateREADME(rep compare.BenchmarkReport, readmePath string) error {
 	b.WriteString(fmt.Sprintf("| Versão do Go (Suíte) | `%s` |\n", rep.HostInfo.GoVersion))
 	b.WriteString(fmt.Sprintf("| Docker | `%s` |\n", rep.HostInfo.DockerVersion))
 	b.WriteString("| Banco de Dados | `postgres:17-alpine` (instância isolada por execução) |\n")
-	b.WriteString("| Build Java | Multi-stage Maven → `eclipse-temurin:21-jre` (`java -jar app.jar`) |\n")
+	b.WriteString("| Build Java | Multi-stage `ghcr.io/graalvm/native-image-community:25` (`-Pnative native:compile`) → `oraclelinux:9-slim` (`/app/app -Xmx128m`, Virtual Threads ON) |\n")
 	b.WriteString("| Build Rust | Multi-stage `rust:1.95` (`cargo build --release`) → `debian:bookworm-slim` |\n\n")
 
 	b.WriteString("## 3. Como Executar a Suíte\n\n")
